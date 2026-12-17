@@ -1,0 +1,1313 @@
+﻿piece,ref,line_text,syl_index,syllable,word_end,punct_after,quantity,accent,position,notes,semitones_above_e,editorial,lost,step_from_previous,direction,context,rule,verdict
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",0,Ἑ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",1,λι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",2,κῶ,false,,L,circ,accent,-,,false,true,,,,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",3,να,true,,S,,after accent,c′,8,false,false,,,,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",4,βα,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",5,θύ,false,,S,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",6,δεν,false,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",7,δρον,true,,S,,after accent,a♭,4,false,false,-4,fall,post,r3,agree
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",8,αἳ,true,,L,grave,accent,c′,8,false,false,4,rise,boundary,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",9,λά,false,,S,acute,accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",10,χε,false,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 1,"Ἑλικῶνα βαθύδενδρον αἳ λάχετε,",11,τε,true,",",S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",0,ἐ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",1,ρι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",2,βρό,false,,S,acute,accent,e♭′,11,false,false,,,,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",3,μου,true,,L,,after accent,d′ c′,10 8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",4,θύ,false,,S,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",5,γα,false,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",6,τρες,true,,S,,after accent,a♭,4,false,false,-4,fall,post,r3,agree
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",7,εὐ,false,,L,,before accent,c′,8,false,false,4,rise,boundary,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",8,ώ,false,,L,acute,accent,c′,8,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",9,λε,false,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 2,"ἐριβρόμου θύγατρες εὐώλενοι,",10,νοι,true,",",L,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",0,μό,false,,S,acute,accent,e♭′,11,false,false,,,,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",1,λε,false,,S,,after accent,d′,10,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",2,τε,true,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",3,συ,false,,S,,before accent,e♭′,11,false,false,,,,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",4,νό,false,,S,acute,accent,e♭′,11,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",5,μαι,false,,L,,after accent,d′,10,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",6,μον,true,,S,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",7,ἵ,false,,S,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",8,να,true,,S,,after accent,d′,10,false,false,0,level,fromAcute,r2,level
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",9,Φοῖ,false,,L,circ,accent,d′ c′,10 8,false,false,0,level,bndAccent,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",10,βον,true,,S,,after accent,a♭,4,false,false,-4,fall,fromFell,r3,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",11,ᾠ,false,,L,,before accent,c′,8,false,false,4,rise,boundary,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",12,δαῖ,false,,L,circ,accent,c′ a♭,8 4,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",13,σι,true,,S,,after accent,a♭,4,false,false,0,level,fromFell,r3,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",14,μέλ,false,,L,acute,accent,c′,8,false,false,4,rise,bndAccent,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",15,ψη,false,,L,,after accent,e♭,-1,false,false,-9,fall,fromAcute,r2,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",16,τε,true,,S,,after accent,e♭,-1,false,false,0,level,post,r3,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",17,χρυ,false,,S,,before accent,g,3,false,false,4,rise,boundary,,
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",18,σε,false,,S,,before accent,g,3,false,false,0,level,pre,r1,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",19,ο,false,,S,,before accent,a♭,4,false,false,1,rise,pre,r1,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",20,κό,false,,S,acute,accent,a♭,4,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 3–4,"μόλετε συνόμαιμον ἵνα Φοῖβον ᾠδαῖσι μέλψητε χρυσεοκόμαν,",21,μαν,true,",",S,,after accent,e♭,-1,false,false,-5,fall,fromAcute,r2,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,0,ὃς,true,,S,grave,accent,e♭′,11,false,false,,,,,
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,1,ἀ,false,,S,,before accent,e♭′,11,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,2,νὰ,true,,S,grave,accent,e♭′,11,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,3,δι,false,,S,,before accent,g′,15,false,false,4,rise,fromGrave,r4,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,4,κό,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,5,ρυμ,false,,L,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,6,βα,true,,S,,after accent,e♭′,11,false,false,-4,fall,post,r3,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,7,Παρ,false,,L,,before accent,g′,15,false,false,4,rise,boundary,,
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,8,νασ,false,,L,,before accent,g′,15,false,false,0,level,pre,r1,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,9,σί,false,,S,acute,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,10,δος,true,,L,,after accent,e♭′,11,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,11,τᾶσ,false,,L,circ,accent,e♭′ c′,11 8,true,false,0,level,bndAccent,,
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,12,δε,true,,S,,after accent,c′,8,false,false,0,level,fromFell,r3,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,13,πέ,false,,S,acute,accent,e♭′ e♭′,11 11,true,false,3,rise,bndAccent,,
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,14,τρας,true,,S,,after accent,d′,10,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,15,ἕ,false,,S,acute,accent,d′,10,false,false,0,level,bndAccent,,
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,16,δραν᾽,true,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 20,20 · 4–5,ὃς ἀνὰ δικόρυμβα Παρνασσίδος τᾶσδε πέτρας ἕδραν᾽ ἅμ᾽,17,ἅμ᾽,true,,S,acute,accent,a♭,4,false,false,-4,fall,bndAccent,,
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,0,ἀ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,1,γα,false,,S,,before accent,a♭,4,false,false,,,,,
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,2,κλυ,false,,S,,before accent,c′,8,false,false,4,rise,pre,r1,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,3,ταῖς,true,,L,circ,accent,c′ a♭,8 4,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,4,Δελ,false,,L,,before accent,c′ d′,8 10,false,false,4,rise,fromFell,,
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,5,φί,false,,S,acute,accent,e♭′,11,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,6,σιν,true,,L,,after accent,d′ e♭′,10 11,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,7,Κασ,false,,L,,before accent,f′,13,false,false,2,rise,boundary,,
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,8,τα,false,,S,,before accent,g′,15,false,false,2,rise,pre,r1,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,9,λί,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,10,δος,true,,S,,after accent,f′,13,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,11,εὐ,false,,L,,before accent,f′ g′,13 15,false,false,0,level,boundary,,
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,12,ύ,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 6–7,ἀγακλυταῖς Δελφίσιν Κασταλίδος εὐύδρου,13,δρου,true,,L,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",0,νά,false,,S,acute,accent,g′,15,false,false,,,,,
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",1,ματ᾽,true,,S,,after accent,e♭′,11,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",2,ἐ,false,,S,,before accent,f′,13,false,false,2,rise,boundary,,
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",3,πι,false,,S,,before accent,f′,13,false,false,0,level,pre,r1,agree
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",4,νί,false,,S,acute,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",5,σε,false,,S,,after accent,d♭′,9,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 7,"νάματ᾽ ἐπινίσεται,",6,ται,true,",",L,,after accent,d♭′,9,false,false,0,level,post,r3,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,0,Δελ,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,1,φὸν,true,,S,grave,accent,c′,8,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,2,ἀ,false,,S,,before accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,3,νὰ,true,,S,grave,accent,c′,8,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,4,πρῶ,false,,L,circ,accent,c′ a♭,8 4,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,5,να,true,,S,,after accent,a♭,4,false,false,0,level,fromFell,r3,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,6,μαν,false,,L,,before accent,c′ d′,8 10,false,false,4,rise,boundary,,
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,7,τεῖ,false,,L,circ,accent,e♭′ d′,11 10,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,8,ον,true,,S,,after accent,c′,8,false,false,-2,fall,fromFell,r3,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,9,ἐ,false,,S,,before accent,c′,8,false,false,0,level,boundary,,
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,10,φέ,false,,S,acute,accent,c′,8,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,11,πων,true,,L,,after accent,g,3,false,false,-5,fall,fromAcute,r2,agree
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,12,πά,false,,S,acute,accent,g,3,false,false,0,level,bndAccent,,
+DAGM 20,20 · 7–8,Δελφὸν ἀνὰ πρῶνα μαντεῖον ἐφέπων πάγον.,13,γον,true,.,S,,after accent,g,3,false,false,0,level,fromAcute,r2,level
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",0,ἦν,true,,L,circ,accent,-,,false,true,,,,,
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",1,κλυ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",2,τὰ,true,,S,grave,accent,f′,13,false,false,,,,,
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",3,με,false,,S,,before accent,f′,13,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",4,γα,false,,S,,before accent,g′,15,false,false,2,rise,pre,r1,agree
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",5,λό,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",6,πο,false,,S,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",7,λις,true,,S,,after accent,g′,15,false,false,0,level,post,r3,agree
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",8,Ἀθ,false,,L,,before accent,g′,15,false,false,0,level,boundary,,
+DAGM 20,20 · 9,"ἦν κλυτὰ μεγαλόπολις Ἀθθίς,",9,θίς,true,",",S,acute,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,0,εὐ,false,,L,,before accent,g′,15,false,false,,,,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,1,χαῖ,false,,L,circ,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,2,σι,true,,S,,after accent,d′,10,false,false,-5,fall,fromCirc,r2,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,3,φε,false,,S,,before accent,d♭′,9,false,false,-1,fall,boundary,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,4,ρό,false,,S,acute,accent,c′,8,false,false,-1,fall,toAccent,r1,against
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,5,πλοι,false,,L,,after accent,b,7,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,6,ο,true,,S,,after accent,b,7,false,false,0,level,post,r3,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,7,ναί,false,,L,acute,accent,d′,10,false,false,3,rise,bndAccent,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,8,ου,false,,L,,after accent,d♭′,9,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,9,σα,true,,S,,after accent,d′,10,false,false,1,rise,post,r3,against
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,10,Τρι,false,,S,,before accent,f′,13,false,false,3,rise,boundary,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,11,τω,false,,L,,before accent,f′ g′,13 15,false,false,0,level,pre,r1,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,12,νί,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,13,δος,true,,L,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,14,δά,false,,S,acute,accent,g′,15,false,false,0,level,bndAccent,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,15,πε,false,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,16,δον,true,,S,,after accent,e♭′,11,false,false,,,,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,17,ἄ,false,,S,acute,accent,f′,13,false,false,2,rise,bndAccent,,
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,18,θραυσ,false,,L,,after accent,c′,8,false,false,-5,fall,fromAcute,r2,agree
+DAGM 20,20 · 9–11,εὐχαῖσι φερόπλοιο ναίουσα Τριτωνίδος δάπεδον ἄθραυστον·,19,τον,true,·,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,0,ἁ,false,,S,,before accent,f′,13,false,false,,,,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,1,γί,false,,S,acute,accent,g♭′,14,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,2,οις,true,,L,,after accent,f′,13,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,3,δὲ,true,,S,grave,accent,d♭′,9,false,false,-4,fall,boundary,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,4,βω,false,,L,,before accent,d′,10,false,false,1,rise,fromGrave,r4,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,5,μοῖ,false,,L,circ,accent,f′ b,13 7,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,6,σιν,true,,S,,after accent,c′,8,false,false,1,rise,fromFell,r3,against
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,7,Ἅ,false,,S,acute,accent,f′,13,false,false,5,rise,bndAccent,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,8,φαισ,false,,L,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,9,τος,true,,S,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,10,αἰ,false,,L,,before accent,d♭′,9,false,false,1,rise,boundary,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,11,εὶ,true,,L,grave,accent,d′,10,false,false,1,rise,toGrave,r1,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,12,θει,false,,L,,before accent,d♭′,9,false,false,-1,fall,fromGrave,r4,against
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,13,νέ,false,,S,acute,accent,d♭′,9,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,14,ων,true,,L,,after accent,c′,8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,15,μῆ,false,,L,circ,accent,c′,8,false,false,0,level,bndAccent,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,16,ρα,true,,S,,after accent,c′,8,false,false,0,level,fromCirc,r2,level
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,17,ταύ,false,,L,acute,accent,d♭′ c′,9 8,false,false,1,rise,bndAccent,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,18,ρων,true,,L,,after accent,b,7,false,false,-1,fall,fromAcute,r3,agree
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,19,ὁ,false,,S,,before accent,b,7,false,false,0,level,boundary,,
+DAGM 20,20 · 11–13,ἁγίοις δὲ βωμοῖσιν Ἅφαιστος αἰεὶ θεινέων μῆρα ταύρων ὁμοῦ·,20,μοῦ,true,·,L,circ,accent,d′ d♭′,10 9,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,0,δέ,true,,S,acute,accent,f′,13,false,false,,,,,
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,1,νιν,true,,S,,after accent,c′,8,false,false,-5,fall,fromAcute,r2,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,2,Ἄ,false,,S,acute,accent,g′,15,false,false,7,rise,bndAccent,,
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,3,ραψ,true,,L,,after accent,e♭′,11,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,4,ἀ,false,,S,,before accent,d′,10,false,false,-1,fall,boundary,,
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,5,τμὸς,true,,S,grave,accent,e♭′,11,false,false,1,rise,toGrave,r1,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,6,ἐς,true,,S,,before accent,f′,13,false,false,2,rise,fromGrave,r4,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,7,Ὄ,false,,S,acute,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,8,λυμ,false,,L,,after accent,e♭′,11,false,false,-2,fall,fromAcute,r2,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,9,πον,true,,S,,after accent,a♭,4,false,false,-7,fall,post,r3,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,10,ἀ,false,,S,,before accent,b,7,false,false,3,rise,boundary,,
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,11,να,false,,S,,before accent,c′,8,false,false,1,rise,pre,r1,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,12,κί,false,,S,acute,accent,d♭′,9,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,13,δνα,false,,S,,after accent,c′,8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 13–14,δέ νιν Ἄραψ ἀτμὸς ἐς Ὄλυμπον ἀνακίδναται·,14,ται,true,·,L,,after accent,b,7,false,false,-1,fall,post,r3,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,0,λι,false,,S,,before accent,a♭,4,false,false,,,,,
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,1,γὺ,true,,S,grave,accent,b,7,false,false,3,rise,toGrave,r1,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,2,δὲ,true,,S,grave,accent,b,7,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,3,λω,false,,L,,before accent,b,7,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,4,τὸς,true,,L,grave,accent,b c′,7 8,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,5,βρέ,false,,S,acute,accent,d♭′,9,false,false,1,rise,fromGrave,r4,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,6,μων,true,,L,,after accent,c′,8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,7,αἰ,false,,L,,before accent,c′ d♭′,8 9,false,false,0,level,boundary,,
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,8,ό,false,,S,acute,accent,d′,10,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,9,λοις,true,,L,,after accent,d♭′ c′,9 8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,10,μέ,false,,S,acute,accent,d♭′,9,false,false,1,rise,bndAccent,,
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,11,λε,false,,S,,after accent,c′,8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,12,σιν,true,,S,,after accent,a♭,4,false,false,-4,fall,post,r3,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,13,ᾠ,false,,L,,before accent,b,7,false,false,3,rise,boundary,,
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,14,δὰν,true,,L,grave,accent,b c′,7 8,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,15,κρέ,false,,S,acute,accent,d♭′,9,false,false,1,rise,fromGrave,r4,agree
+DAGM 20,20 · 14–15,λιγὺ δὲ λωτὸς βρέμων αἰόλοις μέλεσιν ᾠδὰν κρέκει·,16,κει,true,·,L,,after accent,c′,8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,0,χρυ,false,,S,,before accent,f′,13,false,false,,,,,
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,1,σέ,false,,S,acute,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,2,α,true,,S,,after accent,d♭′,9,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,3,δ᾽ἁ,false,,S,,before accent,d′,10,false,false,1,rise,boundary,,
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,4,δύ,false,,S,acute,accent,f′,13,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,5,θρους,true,,L,,after accent,c′,8,false,false,-5,fall,fromAcute,r2,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,6,κί,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,7,θα,false,,S,,after accent,d′,10,false,false,,,,,
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,8,ρις,true,,S,,after accent,d♭′,9,false,false,-1,fall,post,r3,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,9,ὕμ,false,,L,acute,accent,c′,8,false,false,-1,fall,bndAccent,,
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,10,νοι,false,,L,,after accent,b,7,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,11,σιν,true,,S,,after accent,a♭,4,false,false,-3,fall,post,r3,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,12,ἀ,false,,S,,before accent,b,7,false,false,3,rise,boundary,,
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,13,να,false,,S,,before accent,c′,8,false,false,1,rise,pre,r1,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,14,μέλ,false,,L,acute,accent,d♭′,9,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,15,πε,false,,S,,after accent,c′,8,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 15–16,χρυσέα δ᾽ ἁδύθρους κίθαρις ὕμνοισιν ἀναμέλπεται.,16,ται,true,.,L,,after accent,b,7,false,false,-1,fall,post,r3,agree
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,0,ὁ,true,,S,,before accent,g,3,false,false,,,,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,1,δὲ,true,,S,grave,accent,g′,15,false,false,12,rise,toGrave,r1,agree
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,2,τε,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,3,χνι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,4,τῶν,true,,L,circ,accent,a♭′ f′,16 13,false,false,,,,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,5,πρό,false,,S,acute,accent,g′,15,false,false,2,rise,fromFell,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,6,πας,true,,S,,after accent,e♭′,11,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,7,ἑσ,false,,L,,before accent,f′,13,false,false,2,rise,boundary,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,8,μὸς,true,,S,grave,accent,f′,13,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,9,Ἀθ,false,,L,,before accent,f′,13,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,10,θί,false,,S,acute,accent,a♭′,16,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,11,δα,true,,S,,after accent,a♭′,16,false,false,0,level,fromAcute,r2,level
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,12,λα,false,,S,,before accent,g′,15,false,false,-1,fall,boundary,,
+DAGM 20,20 · 16–17,ὁ δὲ τεχνιτῶν πρόπας ἑσμὸς Ἀθθίδα λαχὼν,13,χὼν,true,,L,grave,accent,g′,15,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,0,ἀ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,1,γλα,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,2,ΐ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,3,ζει,true,,L,,after accent,e♭′,11,false,false,,,,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,4,κλυ,false,,S,,before accent,f′,13,false,false,2,rise,boundary,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,5,τὸν,true,,L,grave,accent,f′,13,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,6,παῖ,false,,L,circ,accent,a♭′,16,false,false,3,rise,fromGrave,r4,agree
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,7,δα,true,,S,,after accent,g′,15,false,false,-1,fall,fromCirc,r2,agree
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,8,με,false,,S,,before accent,g′,15,false,false,0,level,boundary,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,9,γά,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,10,λου,true,,L,,after accent,f′,13,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,11,Δι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 17–18,ἀγλαΐζει κλυτὸν παῖδα μεγάλου Διός·,12,ός,true,·,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",0,σοὶ,true,,L,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",1,γὰρ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",2,ἔ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",3,πορ᾽,true,,S,,after accent,c′,8,false,false,,,,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",4,ἀ,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",5,κρο,false,,S,,before accent,e♭′,11,false,false,1,rise,pre,r1,agree
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",6,νι,false,,S,,before accent,f′,13,false,false,2,rise,pre,r1,agree
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",7,φῆ,true,,L,circ,accent,g′,15,false,false,2,rise,toAccent,r1,agree
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",8,τόν,false,,L,acute,accent,a♭′,16,false,false,1,rise,fromCirc,r2,against
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",9,δε,true,,S,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",10,πά,false,,S,acute,accent,a♭′,16,false,false,1,rise,bndAccent,,
+DAGM 20,20 · 18–19,"σοὶ γὰρ ἔπορ᾽ ἀκρονιφῆ τόνδε πάγον,",11,γον,true,",",S,,after accent,f′,13,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",0,ἄμ,false,,L,acute,accent,f′ g′,13 15,false,false,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",1,βροτ᾽,true,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",2,ἀ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",3,ψευ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",4,δέ᾽,true,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",5,οὖ,true,,L,circ,accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",6,πᾶ,false,,L,circ,accent,a♭′,16,false,false,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",7,σι,true,,S,,after accent,g′,15,false,false,-1,fall,fromCirc,r2,agree
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",8,θνα,false,,S,,before accent,g′,15,false,false,0,level,boundary,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",9,τοῖς,true,,L,circ,accent,d♭′ f′,9 13,false,false,-6,fall,toAccent,r1,against
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",10,προ,false,,S,,before accent,g′,15,false,false,2,rise,fromCirc,r2,against
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",11,φαί,false,,L,acute,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",12,νεις,true,,L,,after accent,g′,15,true,false,0,level,fromAcute,r2,level
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",13,λό,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",14,γι,false,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 19–20,"ἄμβροτ᾽ ἀψευδέ᾽ οὖ πᾶσι θνατοῖς προφαίνεις λόγια,",15,α,true,",",S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",0,τρί,false,,S,acute,accent,c′,8,false,false,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",1,πο,false,,S,,after accent,a♭,4,false,false,-4,fall,fromAcute,r2,agree
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",2,δα,true,,S,,after accent,c′,8,false,false,4,rise,post,r3,against
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",3,μαν,false,,L,,before accent,c′,8,false,false,0,level,boundary,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",4,τεῖ,false,,L,circ,accent,d′ c′,10 8,false,false,2,rise,toAccent,r1,agree
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",5,ον,true,,S,,after accent,d′,10,false,false,2,rise,fromFell,r3,against
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",6,ὡς,true,,L,,before accent,e♭′,11,false,false,1,rise,boundary,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",7,εἷ,false,,L,circ,accent,f′ e♭′,13 11,false,false,2,rise,toAccent,r1,agree
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",8,λες,true,",",S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",9,ὃν,true,,L,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",10,μέ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",11,γας,true,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",12,ἐ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",13,φρού,false,,L,acute,accent,e♭′ a♭′,11 16,false,false,,,,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",14,ρει,true,,L,,after accent,f′ g′,13 15,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",15,δρά,false,,S,acute,accent,a♭′,16,false,false,1,rise,bndAccent,,
+DAGM 20,20 · 21–22,"τρίποδα μαντεῖον ὡς εἷλες, ὃν μέγας ἐφρούρει δράκων,",16,κων,true,",",L,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",0,ὅ,false,,S,acute,accent,g′,15,false,false,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",1,τε,true,,S,,after accent,g,3,false,false,-12,fall,fromAcute,r2,agree
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",2,τέ,false,,S,acute,accent,g′,15,false,false,12,rise,bndAccent,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",3,κος,true,,L,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",4,Γᾶς,true,,L,circ,accent,-,,false,true,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",5,ἀ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",6,πέσ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",7,τη,false,,L,,after accent,d′ e♭′,10 11,true,false,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",8,σας,true,,S,,after accent,f′,13,false,false,2,rise,post,r3,against
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",9,αἰ,false,,L,,before accent,f′,13,false,false,0,level,boundary,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",10,ό,false,,S,acute,accent,a♭′,16,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",11,λον,true,,S,,after accent,a♭′,16,false,false,0,level,fromAcute,r2,level
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",12,ἑ,false,,S,,before accent,g′,15,false,false,-1,fall,boundary,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",13,λικ,false,,L,,before accent,g′,15,false,false,0,level,pre,r1,agree
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",14,τὰν,true,,L,grave,accent,g′,15,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",15,φυ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 22–23,"ὅτε τέκος Γᾶς ἀπέστησας αἰόλον ἑλικτὰν φυάν,",16,άν,true,",",S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,0,ἔσθ᾽,true,,L,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,1,ὁ,true,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,2,θὴρ,true,,L,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,3,πυ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,4,κνὰ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,5,συ,false,,S,,before accent,d′,10,false,false,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,6,ρί,false,,S,acute,accent,e♭′,11,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,7,γματ᾽,true,,S,,after accent,c′,8,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,8,ἱ,false,,S,,before accent,d′ e♭′,10 11,false,false,2,rise,boundary,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,9,εὶς,true,,L,grave,accent,f′,13,false,false,2,rise,toGrave,r1,agree
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,10,ἀ,false,,S,,before accent,f′,13,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,11,θώ,false,,L,acute,accent,a♭′,16,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,12,πευτ᾽,true,,L,,after accent,a♭′,16,false,false,0,level,fromAcute,r2,level
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,13,ἀ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,14,πέ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,15,πνευσ᾽,true,,L,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,16,ὁ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 23–24,ἔσθ᾽ ὁ θὴρ πυκνὰ συρίγματ᾽ ἱεὶς ἀθώπευτ᾽ ἀπέπνευσ᾽ ὁμῶς·,17,μῶς,true,·,L,circ,accent,-,,false,true,,,,,
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",0,ὡς,true,,L,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",1,δὲ,true,,S,grave,accent,g′,15,false,false,,,,,
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",2,Γα,false,,S,,before accent,g′,15,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",3,λα,false,,S,,before accent,a♭′,16,false,false,1,rise,pre,r1,agree
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",4,τᾶν,true,,L,circ,accent,a′ a♭′,17 16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",5,ἄ,false,,S,acute,accent,a♭′,16,false,false,0,level,fromFell,,
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",6,ρης,true,,L,,after accent,g′,15,false,false,-1,fall,fromAcute,r2,agree
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",7,βάρ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",8,βα,false,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 25,"ὡς δὲ Γαλατᾶν ἄρης βάρβαρος,",9,ρος,true,",",S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",0,τάνδ᾽,true,,L,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",1,ὃς,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",2,ἐ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",3,πὶ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",4,γαῖ,false,,L,circ,accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",5,αν,true,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",6,ἐ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",7,πέ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",8,ρασ᾽,true,,S,,after accent,d′ e♭′,10 11,false,false,,,,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",9,ἀ,false,,S,,before accent,f′,13,false,false,2,rise,boundary,,
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",10,σέπ,false,,L,acute,accent,a♭′,16,false,false,3,rise,toAccent,r1,agree
+DAGM 20,20 · 25–26,"τάνδ᾽ ὃς ἐπὶ γαῖαν ἐπέρασ᾽ ἀσέπτως,",11,τως,true,",",L,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 27,ἀλλ᾽ ἰὼ γένναν,0,ἀλλ᾽,true,,L,,before accent,-,,false,true,,,,,
+DAGM 20,20 · 27,ἀλλ᾽ ἰὼ γένναν,1,ἰ,false,,S,,before accent,g′,15,false,false,,,,,
+DAGM 20,20 · 27,ἀλλ᾽ ἰὼ γένναν,2,ὼ,true,,L,grave,accent,g′,15,false,false,0,level,toGrave,r1,agree
+DAGM 20,20 · 27,ἀλλ᾽ ἰὼ γένναν,3,γέν,false,,L,acute,accent,g′ a♭′,15 16,false,false,0,level,fromGrave,r4,agree
+DAGM 20,20 · 27,ἀλλ᾽ ἰὼ γένναν,4,ναν,true,,S,,after accent,f′,13,false,false,-3,fall,fromAcute,r2,agree
+DAGM 20,20 · 28,θάλος φιλόμαχον,0,θά,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 20,20 · 28,θάλος φιλόμαχον,1,λος,true,,L,,after accent,g′,15,false,false,,,,,
+DAGM 20,20 · 28,θάλος φιλόμαχον,2,φι,false,,S,,before accent,g′,15,false,false,0,level,boundary,,
+DAGM 20,20 · 28,θάλος φιλόμαχον,3,λό,false,,S,acute,accent,a♭′,16,false,false,1,rise,toAccent,r1,agree
+DAGM 20,20 · 28,θάλος φιλόμαχον,4,μα,false,,S,,after accent,-,,false,true,,,,,
+DAGM 20,20 · 28,θάλος φιλόμαχον,5,χον,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,0,Ἶτ᾽,true,,L,circ,accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,1,ἐ,false,,S,,before accent,f′,13,false,false,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,2,πὶ,true,,S,grave,accent,f′,13,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,3,τη,false,,L,,before accent,f′,13,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,4,λέσ,false,,L,acute,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,5,κο,false,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,6,πον,true,,L,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,7,τάν,false,,L,acute,accent,e′ d′,12 10,false,false,0,level,bndAccent,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,8,δε,true,,S,,after accent,d′,10,false,false,0,level,fromAcute,r3,agree
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,9,Παρ,false,,L,,before accent,a,5,false,false,-5,fall,boundary,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,10,νασ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,11,σί,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,12,αν,true,,L,,after accent,e′,12,false,false,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,13,φι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,14,λό,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,15,χο,false,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 1,Ἶτ᾽ ἐπὶ τηλέσκοπον τάνδε Παρνασσίαν φιλόχορον,16,ρον,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",0,δι,false,,S,,before accent,d′,10,false,false,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",1,κό,false,,S,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",2,ρυ,false,,S,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",3,φον,true,,L,,after accent,f′,13,false,false,3,rise,post,r3,against
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",4,κλει,false,,L,,before accent,d′ b♭,10 6,false,false,-3,fall,boundary,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",5,τύν,true,",",S,acute,accent,d′,10,false,false,4,rise,toAccent,r1,agree
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",6,ὕμ,false,,L,acute,accent,e′,12,false,false,2,rise,fromAccPause,r2,against
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",7,νων,true,,L,,after accent,e′ b♭,12 6,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",8,κα,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",9,τάρ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",10,χε,false,,S,,after accent,d′,10,false,false,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",11,τε,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",12,δ᾽ἐ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 2,"δικόρυφον κλειτύν, ὕμνων κατάρχετε δ᾽ ἐμῶν,",13,μῶν,true,",",L,circ,accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",0,Πι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",1,ε,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",2,ρί,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",3,δες,true,",",S,,after accent,f′,13,false,false,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",4,αἳ,true,,L,grave,accent,g′,15,false,false,2,rise,pause,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",5,νι,false,,S,,before accent,g′,15,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",6,φο,false,,S,,before accent,g′,15,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",7,βό,false,,S,acute,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",8,λους,true,,L,,after accent,e♭′,11,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",9,πέ,false,,S,acute,accent,e♭′,11,false,false,0,level,bndAccent,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",10,τρας,true,,L,,after accent,d′,10,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",11,ναί,false,,L,acute,accent,e♭′,11,false,false,1,rise,bndAccent,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",12,εθ᾽,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",13,Ἑ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",14,λι,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",15,κω,false,,L,,before accent,b♭,6,false,false,,,,,
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",16,νί,false,,S,acute,accent,f′,13,false,false,7,rise,toAccent,r1,agree
+DAGM 21,21 · 3,"Πιερίδες, αἳ νιφοβόλους πέτρας ναίεθ᾽ Ἑλικωνίδας·",17,δας,true,·,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",0,μέλ,false,,L,acute,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",1,πε,false,,S,,after accent,b♭,6,false,false,-7,fall,fromAcute,r2,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",2,τε,true,,S,,after accent,f′,13,false,false,7,rise,post,r3,against
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",3,δὲ,true,,S,grave,accent,f′,13,false,false,0,level,boundary,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",4,Πύ,false,,S,acute,accent,f′,13,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",5,θι,false,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",6,ον,true,,L,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",7,Χρυ,false,,S,,before accent,d′,10,false,false,-2,fall,boundary,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",8,σε,false,,S,,before accent,d′,10,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",9,ο,false,,S,,before accent,e′,12,false,false,2,rise,pre,r1,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",10,χαί,false,,L,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",11,ταν,true,",",S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",12,ἕ,false,,S,acute,accent,e′,12,false,false,0,level,pause,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",13,κα,false,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",14,τον,true,",",S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",15,εὐ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",16,λύ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 4,"μέλπετε δὲ Πύθιον Χρυσεοχαίταν, ἕκατον, εὐλύραν",17,ραν,true,,S,,after accent,b♭,6,false,false,,,,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",0,Φοῖ,false,,L,circ,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",1,βον,true,",",S,,after accent,b♭,6,false,false,-7,fall,fromCirc,r2,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",2,ὃν,true,,S,grave,accent,b♭,6,false,false,0,level,pause,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",3,ἔ,false,,S,acute,accent,f′,13,false,false,7,rise,fromGrave,r4,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",4,τικ,false,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",5,τε,true,,S,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",6,Λα,false,,S,,before accent,e′,12,false,false,0,level,boundary,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",7,τὼ,true,,L,grave,accent,e′,12,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",8,μά,false,,S,acute,accent,e′,12,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",9,και,false,,L,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",10,ρα,true,,S,,after accent,d′,10,false,false,0,level,post,r3,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",11,πα,false,,S,,before accent,d′,10,false,false,0,level,boundary,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",12,ρὰ,true,,S,grave,accent,e′,12,true,false,2,rise,toGrave,r1,agree
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",13,λίμ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",14,ναι,true,,L,,after accent,d′,10,true,false,,,,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",15,κλυ,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 21,21 · 5,"Φοῖβον, ὃν ἔτικτε Λατὼ μάκαιρα παρὰ λίμναι κλυταῖ,",16,ταῖ,true,",",L,circ,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,0,χερ,false,,L,,before accent,f′,13,false,false,,,,,
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,1,σὶ,true,,S,grave,accent,f′,13,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,2,γλαυ,false,,L,,before accent,f′,13,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,3,κᾶς,true,,L,circ,accent,g′ e♭′,15 11,false,false,2,rise,toAccent,r1,agree
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,4,ἐ,false,,S,,before accent,d′,10,false,false,-1,fall,fromFell,,
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,5,λαί,false,,L,acute,accent,e♭′,11,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,6,ας,true,,L,,after accent,d′,10,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,7,θι,false,,S,,before accent,d′,10,false,false,0,level,boundary,,
+DAGM 21,21 · 6,χερσὶ γλαυκᾶς ἐλαίας θιγοῦσ᾽,8,γοῦσ᾽,true,,L,circ,accent,d′ b♭,10 6,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 7,ἐριθαλῆ.,0,ἐ,false,,S,,before accent,a,5,false,false,,,,,
+DAGM 21,21 · 7,ἐριθαλῆ.,1,ρι,false,,S,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 7,ἐριθαλῆ.,2,θα,false,,S,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 7,ἐριθαλῆ.,3,λῆ,true,.,L,circ,accent,-,,false,true,,,,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,0,Πᾶς,true,,L,circ,accent,a e,5 0,false,false,,,,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,1,δὲ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,2,γά,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,3,θη,false,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,4,σε,true,,S,,after accent,e′,12,false,false,,,,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,5,πό,false,,S,acute,accent,f′,13,false,false,1,rise,bndAccent,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,6,λος,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,7,οὐ,false,,L,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,8,ρά,false,,S,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,9,νι,false,,S,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 8,Πᾶς δὲ γάθησε πόλος οὐράνιος,10,ος,true,,S,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,0,νη,false,,L,,before accent,d′,10,false,false,,,,,
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,1,νέ,false,,S,acute,accent,f′,13,false,false,3,rise,toAccent,r1,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,2,μους,true,,L,,after accent,e,0,false,false,-13,fall,fromAcute,r2,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,3,δ᾽ἔσ,false,,L,acute,accent,f′,13,false,false,13,rise,bndAccent,,
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,4,χεν,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,5,αἰ,false,,L,,before accent,d′,10,false,false,0,level,boundary,,
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,6,θὴρ,true,,L,grave,accent,d′ e′,10 12,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,7,ἀ,false,,S,,before accent,f′,13,false,false,1,rise,fromGrave,r4,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,8,ελ,false,,L,,before accent,f′,13,true,false,0,level,pre,r1,agree
+DAGM 21,21 · 9,νηνέμους δ᾽ ἔσχεν αἰθὴρ ἀελλᾶν,9,λᾶν,true,,L,circ,accent,-,,false,true,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,0,τα,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,1,χυ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,2,πε,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,3,τεῖς,true,,L,circ,accent,d′,10,false,false,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,4,δρό,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,5,μους,true,·,L,,after accent,e,0,false,false,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,6,λῆ,false,,L,circ,accent,e′,12,false,false,12,rise,pause,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,7,ξε,true,,S,,after accent,c′,8,false,false,-4,fall,fromCirc,r2,agree
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,8,δὲ,true,,S,grave,accent,c′,8,false,false,0,level,boundary,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,9,βα,false,,S,,before accent,b,7,false,false,-1,fall,fromGrave,r4,against
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,10,ρύ,false,,S,acute,accent,b,7,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,11,βρο,false,,S,,after accent,e,0,false,false,-7,fall,fromAcute,r2,agree
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,12,μον,true,,L,,after accent,e,0,false,false,0,level,post,r3,agree
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,13,Νη,false,,L,,before accent,c′ f′,8 13,false,false,8,rise,boundary,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,14,ρέ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 9–10,ταχυπετεῖς δρόμους· λῆξε δὲ βαρύβρομον Νηρέως,15,ως,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",0,οἶδμ᾽,true,,L,circ,accent,- a, 5,false,true,,,,,
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",1,ἠ,false,,L,,before accent,a,5,false,false,,,,,
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",2,δὲ,true,,S,grave,accent,a,5,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",3,μέ,false,,S,acute,accent,d′,10,false,false,5,rise,fromGrave,r4,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",4,γας,true,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",5,Ὠ,false,,L,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",6,κε,false,,S,,before accent,d′,10,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",7,α,false,,S,,before accent,d′,10,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",8,νός,true,",",S,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",9,ὃς,true,,L,grave,accent,d′,10,false,false,0,level,fromAccPause,r2,level
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",10,πέ,false,,S,acute,accent,f′,13,false,false,3,rise,fromGrave,r4,agree
+DAGM 21,21 · 11,"οἶδμ᾽ ἠδὲ μέγας Ὠκεανός, ὃς πέριξ",11,ριξ,true,,S,,after accent,f′,13,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 12,ἀγκάλαις ἀμπέχει.,0,ἀγ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 12,ἀγκάλαις ἀμπέχει.,1,κά,false,,S,acute,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 12,ἀγκάλαις ἀμπέχει.,2,λαις,true,,L,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 12,ἀγκάλαις ἀμπέχει.,3,ἀμ,false,,L,,before accent,d′ e′,10 12,false,false,0,level,boundary,,
+DAGM 21,21 · 12,ἀγκάλαις ἀμπέχει.,4,πέ,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 12,ἀγκάλαις ἀμπέχει.,5,χει,true,.,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,0,τό,false,,S,acute,accent,e′,12,false,false,,,,,
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,1,τε,true,,S,,after accent,c′,8,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,2,λι,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,3,πὼγ,true,,L,grave,accent,d′,10,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,4,Κυν,false,,L,,before accent,d′ e′,10 12,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,5,θί,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,6,αν,true,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,7,νᾶ,false,,L,circ,accent,e′ e,12 0,false,false,0,level,bndAccent,,
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,8,σον,true,,S,,after accent,e,0,false,false,0,level,fromFell,r3,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,9,ἐ,false,,S,,before accent,e,0,false,false,0,level,boundary,,
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,10,πέ,false,,S,acute,accent,b,7,true,false,7,rise,toAccent,r1,agree
+DAGM 21,21 · 13,τότε λιπὼγ Κυνθίαν νᾶσον ἐπέβα,11,βα,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,0,πρω,false,,L,,before accent,d′,10,false,false,,,,,
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,1,τό,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,2,καρ,false,,L,,after accent,b c′,7 8,false,false,,,,,
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,3,πογ,true,,L,,after accent,d′,10,false,false,2,rise,post,r3,against
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,4,κλυ,false,,S,,before accent,d′,10,false,false,0,level,boundary,,
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,5,τὰν,true,,S,grave,accent,e′,12,false,false,2,rise,toGrave,r1,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,6,Ἀτ,false,,L,,before accent,e′,12,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,7,θίδ᾽,true,,S,acute,accent,a′,17,false,false,5,rise,toAccent,r1,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,8,ἐ,false,,S,,before accent,e′,12,false,false,-5,fall,fromAcute,r2,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,9,πὶ,true,,S,grave,accent,f′,13,false,false,1,rise,toGrave,r1,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,10,γα,false,,S,,before accent,f′ e′,13 12,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,11,λό,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 13–14,πρωτόκαρπογ κλυτὰν Ἀτθίδ᾽ ἐπὶ γαλόφῳ,12,φῳ,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 14,Τριτωνίδος·,0,Τρι,false,,S,,before accent,d′,10,true,false,,,,,
+DAGM 21,21 · 14,Τριτωνίδος·,1,τω,false,,L,,before accent,d′ e′,10 12,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 14,Τριτωνίδος·,2,νί,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 14,Τριτωνίδος·,3,δος,true,·,S,,after accent,e′,12,false,false,,,,,
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,0,με,false,,S,,before accent,a,5,false,false,,,,,
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,1,λί,false,,S,acute,accent,d′,10,false,false,5,rise,toAccent,r1,agree
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,2,πνο,false,,S,,after accent,b,7,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,3,ον,true,,L,,after accent,d′,10,false,false,3,rise,post,r3,against
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,4,δὲ,true,,S,grave,accent,e♭′,11,false,false,1,rise,boundary,,
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,5,Λί,false,,S,acute,accent,g′,15,false,false,4,rise,fromGrave,r4,agree
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,6,βυς,true,,S,,after accent,e♭′,11,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,7,αὐ,false,,L,,before accent,d′,10,false,false,-1,fall,boundary,,
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,8,δὰγ,true,,L,grave,accent,d′,10,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,9,χέ,false,,S,acute,accent,e♭′,11,false,false,1,rise,fromGrave,r4,agree
+DAGM 21,21 · 15,μελίπνοον δὲ Λίβυς αὐδὰγ χέων,10,ων,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,0,ἁ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,1,δεῖ,false,,L,circ,accent,- b♭, 6,false,true,,,,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,2,αν,true,,S,,after accent,b♭,6,false,false,,,,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,3,ὄ,false,,S,acute,accent,b♭,6,false,false,0,level,bndAccent,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,4,πα,true,,S,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,5,μει,false,,L,,before accent,a,5,false,false,0,level,boundary,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,6,γνύ,false,,S,acute,accent,e′,12,false,false,7,rise,toAccent,r1,agree
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,7,με,false,,S,,after accent,a,5,false,false,-7,fall,fromAcute,r2,agree
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,8,νος,true,,S,,after accent,a,5,false,false,0,level,post,r3,agree
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,9,αἰ,false,,L,,before accent,a b♭,5 6,false,false,0,level,boundary,,
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,10,ό,false,,S,acute,accent,b,7,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 15–16,ἁδεῖαν ὄπα μειγνύμενος αἰόλοις,11,λοις,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,0,ἅ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,1,μα,true,,S,,after accent,b♭,6,false,false,,,,,
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,2,δ᾽ἴ,false,,S,acute,accent,d′,10,false,false,4,rise,bndAccent,,
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,3,α,false,,S,,after accent,d′,10,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,4,χεμ,true,,L,,after accent,b♭,6,false,false,-4,fall,post,r3,agree
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,5,πε,false,,S,,before accent,a,5,false,false,-1,fall,boundary,,
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,6,τρο,false,,S,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,7,κα,false,,S,,before accent,b♭,6,false,false,1,rise,pre,r1,agree
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,8,τοί,false,,L,acute,accent,b,7,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,9,κη,false,,L,,after accent,b♭,6,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,10,τος,true,,S,,after accent,a,5,false,false,-1,fall,post,r3,agree
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,11,ἀ,false,,S,,before accent,a,5,false,false,0,level,boundary,,
+DAGM 21,21 · 16–17,ἅμα δ᾽ ἴαχεμ πετροκατοίκητος ἀχὼ,12,χὼ,true,,L,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,0,ὁ,true,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,1,δὲ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,2,γέ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,3,γαθ᾽,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,4,ὅ,false,,S,acute,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,5,τι,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,6,νό,false,,S,acute,accent,f′,13,false,false,3,rise,bndAccent,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,7,ῳ,true,,L,,after accent,f′,13,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,8,δε,false,,L,,before accent,d′,10,false,false,-3,fall,boundary,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,9,ξά,false,,S,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,10,με,false,,S,,after accent,b,7,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,11,νος,true,,S,,after accent,c′,8,false,false,1,rise,post,r3,against
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,12,ἀμ,false,,L,,before accent,d′ e′,10 12,false,false,2,rise,boundary,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,13,βρό,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,14,ταν,true,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,15,Δι,false,,S,,before accent,f′,13,true,false,1,rise,boundary,,
+DAGM 21,21 · 17–18,ὁ δὲ γέγαθ᾽ ὅτι νόῳ δεξάμενος ἀμβρόταν Διὸς,16,ὸς,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,0,ἀνθ᾽,true,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,1,ὧν,true,,L,circ,accent,c′ b,8 7,false,false,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,2,ἐ,false,,S,,before accent,c′,8,false,false,1,rise,fromFell,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,3,κεί,false,,L,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,4,νας,true,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,5,ἀπ᾽,true,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,6,ἀρ,false,,L,,before accent,d′,10,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,7,χᾶς,true,,L,circ,accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,8,Παι,false,,L,,before accent,e′,12,false,false,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,9,ή,false,,L,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,10,ο,false,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,11,να,true,,S,,after accent,d′,10,false,false,0,level,post,r3,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,12,κι,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,13,κλῄσ,false,,L,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,14,κο,false,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,15,μεν,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,16,ἅ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,17,πας,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,18,λα,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,19,ὸς,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,20,αὐ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,21,τοχ,false,,L,,before accent,e′,12,false,false,,,,,
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,22,θό,false,,S,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 18–20,ἀνθ᾽ ὧν ἐκείνας ἀπ᾽ ἀρχᾶς Παιήονα κικλῄσκομεν ἅπας λαὸς αὐτοχθόνων,23,νων,true,,L,,after accent,e,0,false,false,-12,fall,fromAcute,r2,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,0,ἠ,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,1,δὲ,true,,S,grave,accent,c′,8,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,2,Βάκ,false,,L,acute,accent,e′,12,false,false,4,rise,fromGrave,r4,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,3,χου,true,,L,,after accent,c′,8,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,4,μέ,false,,S,acute,accent,c′,8,false,false,0,level,bndAccent,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,5,γας,true,,L,,after accent,b,7,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,6,θυρ,false,,L,,before accent,f,1,false,false,-6,fall,boundary,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,7,σο,false,,S,,before accent,f,1,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,8,πλὴξ,true,,L,grave,accent,a,5,false,false,4,rise,toGrave,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,9,ἑσ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,10,μὸς,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,11,ἱ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,12,ε,false,,S,,before accent,c′,8,false,false,,,,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,13,ρὸς,true,,L,grave,accent,d′,10,false,false,2,rise,toGrave,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,14,τε,false,,S,,before accent,d′,10,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,15,χνι,false,,S,,before accent,e′,12,false,false,2,rise,pre,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,16,τῶν,true,,L,circ,accent,f′ e′,13 12,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,17,ἔ,false,,S,acute,accent,f′,13,false,false,1,rise,fromFell,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,18,νοι,false,,L,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,19,κος,true,,L,,after accent,d′ e′,10 12,false,false,0,level,post,r3,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,20,πό,false,,S,acute,accent,f′,13,false,false,1,rise,bndAccent,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,21,λει,true,,L,,after accent,f′,13,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,22,Κε,false,,S,,before accent,e′,12,false,false,-1,fall,boundary,,
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,23,κρο,false,,S,,before accent,e′,12,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,24,πί,false,,S,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 20–21,ἠδὲ Βάκχου μέγας θυρσοπλὴξ ἑσμὸς ἱερὸς τεχνιτῶν ἔνοικος πόλει Κεκροπίᾳ.,25,ᾳ,true,.,L,,after accent,e,0,false,false,-12,fall,fromAcute,r2,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",0,ἀλ,false,,L,,before accent,e,0,false,false,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",1,λὰ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",2,χρησ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",3,μῳ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",4,δὸν,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",5,ὃς,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",6,ἔ,false,,S,acute,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",7,χεις,true,,L,,after accent,d′ e′,10 12,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",8,τρί,false,,S,acute,accent,f′,13,false,false,1,rise,bndAccent,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",9,πο,false,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",10,δα,true,",",S,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",11,βαῖν᾽,true,,L,circ,accent,f,1,false,false,-11,fall,pause,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",12,ἐ,false,,S,,before accent,e′,12,false,false,11,rise,fromCirc,r2,against
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",13,πὶ,true,,S,grave,accent,e′,12,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",14,θε,false,,S,,before accent,e′,12,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",15,οσ,false,,L,,before accent,e′,12,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",16,τι,false,,S,,before accent,e′,12,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",17,βέ,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",18,α,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",19,τάν,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",20,δε,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",21,Παρ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",22,να,false,,S,,before accent,- e, 0,false,true,,,,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",23,σί,false,,S,acute,accent,f♯′,14,false,false,14,rise,toAccent,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",24,αν,true,,L,,after accent,f♯′,14,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",25,δει,false,,L,,before accent,e′,12,false,false,-2,fall,boundary,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",26,ρά,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",27,δα,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",28,φι,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",29,λέν,false,,L,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",30,θε,false,,S,,after accent,e,0,false,false,-12,fall,fromAcute,r2,agree
+DAGM 21,21 · 21–23,"ἀλλὰ χρησμῳδὸν ὃς ἔχεις τρίποδα, βαῖν᾽ ἐπὶ θεοστιβέα τάνδε Παρνασίαν δειράδα φιλένθεον.",31,ον,true,.,S,,after accent,e,0,false,false,0,level,post,r3,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,0,Ἀμ,false,,L,,before accent,a,5,false,false,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,1,φὶ,true,,S,grave,accent,d′,10,false,false,5,rise,toGrave,r1,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,2,πλό,false,,S,acute,accent,e♭′,11,false,false,1,rise,fromGrave,r4,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,3,κα,false,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,4,μον,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,5,σὺ,true,,S,grave,accent,-,,false,true,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,6,δ᾽οἰ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,7,νῶ,false,,L,circ,accent,e♭′ d′,11 10,false,false,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,8,πα,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,9,δά,false,,S,acute,accent,b,7,false,false,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,10,φνας,true,,L,,after accent,b♭,6,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,11,κλά,false,,S,acute,accent,a,5,false,false,-1,fall,bndAccent,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,12,δον,true,,L,,after accent,a,5,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,13,πλε,false,,L,,before accent,a,5,false,false,0,level,boundary,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,14,ξά,false,,S,acute,accent,e′,12,false,false,7,rise,toAccent,r1,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,15,με,false,,S,,after accent,a,5,false,false,-7,fall,fromAcute,r2,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,16,νος,true,,S,,after accent,a,5,false,false,0,level,post,r3,agree
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,17,ἀ,false,,S,,before accent,a b♭,5 6,false,false,0,level,boundary,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,18,πλέ,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 23–24,Ἀμφὶ πλόκαμον σὺ δ᾽ οἰνῶπα δάφνας κλάδον πλεξάμενος ἀπλέτους,19,τους,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",0,ἀμ,false,,L,,before accent,g a,3 5,false,false,,,,,
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",1,βρό,false,,S,acute,accent,b♭,6,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",2,ται,true,,L,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",3,χει,false,,L,,before accent,g,3,false,false,-2,fall,boundary,,
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",4,ρὶ,true,,S,grave,accent,g,3,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",5,σύ,false,,S,acute,accent,b,7,false,false,4,rise,fromGrave,r4,agree
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",6,ρων,true,",",L,,after accent,b♭,6,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",7,ἄ,false,,S,acute,accent,b♭,6,false,false,0,level,pause,,
+DAGM 21,21 · 24–25,"ἀμβρόται χειρὶ σύρων, ἄναξ,",8,ναξ,true,",",S,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 25,κόραι.,0,κό,false,,S,acute,accent,a,5,false,false,,,,,
+DAGM 21,21 · 25,κόραι.,1,ραι,true,.,L,,after accent,g,3,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",0,ἀλ,false,,L,,before accent,e,0,true,false,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",1,λὰ,true,,S,grave,accent,e′,12,false,false,12,rise,toGrave,r1,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",2,Λα,false,,S,,before accent,e′ f′,12 13,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",3,τοῦς,true,,L,circ,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",4,ἐ,false,,S,,before accent,f′,13,false,false,0,level,fromCirc,r2,level
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",5,ρα,false,,S,,before accent,f′,13,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",6,το,false,,S,,before accent,f′,13,false,false,0,level,pre,r1,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",7,γλέ,false,,S,acute,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",8,φα,false,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",9,ρον,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",10,ἔρ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",11,νος,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",12,ἀ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",13,γρί,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",14,αμ,true,,L,,after accent,c′,8,false,false,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",15,παῖ,false,,L,circ,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",16,δα,true,,S,,after accent,c′,8,false,false,-2,fall,fromCirc,r2,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",17,Γᾶς,true,,L,circ,accent,f′ -,13 ,false,true,5,rise,bndAccent,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",18,τ᾽ἔ,false,,S,acute,accent,f♯′,14,false,false,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",19,πε,false,,S,,after accent,d′,10,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",20,φνες,true,,S,,after accent,d′,10,false,false,0,level,post,r3,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",21,ἰ,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",22,οῖς,true,",",L,circ,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",23,ὁ,false,,S,,before accent,e′,12,false,false,0,level,fromAccPause,r2,level
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",24,μοί,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 26–27,"ἀλλὰ Λατοῦς ἐρατογλέφαρον ἔρνος ἀγρίαμ παῖδα Γᾶς τ᾽ ἔπεφνες ἰοῖς, ὁμοίως",25,ως,true,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 28,πόθον ἔσχε ματρὸς,0,πό,false,,S,acute,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 28,πόθον ἔσχε ματρὸς,1,θον,true,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 28,πόθον ἔσχε ματρὸς,2,ἔσ,false,,L,acute,accent,f′,13,false,false,1,rise,bndAccent,,
+DAGM 21,21 · 28,πόθον ἔσχε ματρὸς,3,χε,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 28,πόθον ἔσχε ματρὸς,4,μα,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 21,21 · 28,πόθον ἔσχε ματρὸς,5,τρὸς,true,,S,grave,accent,e′,12,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 28–29,θῆρ᾽ ᾇ κατέκτας ὃς,0,θῆρ᾽,true,,L,circ,accent,f′ d′,13 10,false,false,,,,,
+DAGM 21,21 · 28–29,θῆρ᾽ ᾇ κατέκτας ὃς,1,ᾇ,true,,L,circ,accent,d′,10,false,false,0,level,fromFell,,
+DAGM 21,21 · 28–29,θῆρ᾽ ᾇ κατέκτας ὃς,2,κα,false,,S,,before accent,e′,12,false,false,2,rise,fromCirc,r2,against
+DAGM 21,21 · 28–29,θῆρ᾽ ᾇ κατέκτας ὃς,3,τέκ,false,,L,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 28–29,θῆρ᾽ ᾇ κατέκτας ὃς,4,τας,true,,S,,after accent,e,0,false,false,-13,fall,fromAcute,r2,agree
+DAGM 21,21 · 28–29,θῆρ᾽ ᾇ κατέκτας ὃς,5,ὃς,true,,S,grave,accent,a,5,false,false,5,rise,boundary,,
+DAGM 21,21 · 31,ἐπεφρούρεις δὲ Γᾶς,0,ἐ,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 31,ἐπεφρούρεις δὲ Γᾶς,1,πε,false,,S,,before accent,d′,10,false,false,,,,,
+DAGM 21,21 · 31,ἐπεφρούρεις δὲ Γᾶς,2,φρού,false,,L,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 21,21 · 31,ἐπεφρούρεις δὲ Γᾶς,3,ρεις,true,,L,,after accent,e -,0 ,false,true,-12,fall,fromAcute,r2,agree
+DAGM 21,21 · 31,ἐπεφρούρεις δὲ Γᾶς,4,δὲ,true,,S,grave,accent,a′,17,false,false,,,,,
+DAGM 21,21 · 31,ἐπεφρούρεις δὲ Γᾶς,5,Γᾶς,true,,L,circ,accent,a′ -,17 ,false,true,0,level,fromGrave,r4,agree
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,0,βάρ,false,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,1,βα,false,,S,,after accent,g′,15,false,false,,,,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,2,ρος,true,,S,,after accent,a′,17,false,false,2,rise,post,r3,against
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,3,Ἄ,false,,S,acute,accent,b♭′,18,false,false,1,rise,bndAccent,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,4,ρης,true,,L,,after accent,a′,17,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,5,ὅ,false,,S,acute,accent,a′,17,false,false,0,level,bndAccent,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,6,τε,true,,S,,after accent,f′,13,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,7,τε,false,,S,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,8,ὸμ,true,,L,grave,accent,g′,15,false,false,,,,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,9,μαν,false,,L,,before accent,a′,17,false,false,2,rise,fromGrave,r4,agree
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,10,τό,false,,S,acute,accent,b♭′,18,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,11,συ,false,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 32,βάρβαρος Ἄρης ὅτε τεὸμ μαντόσυνον,12,νον,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,0,λῃ,false,,L,,before accent,d′,10,false,false,,,,,
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,1,ζό,false,,S,acute,accent,f′,13,false,false,3,rise,toAccent,r1,agree
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,2,με,false,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,3,νος,true,,S,,after accent,f′,13,false,false,1,rise,post,r3,against
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,4,ὤ,false,,L,acute,accent,g′,15,false,false,2,rise,bndAccent,,
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,5,λεθ᾽,true,,S,,after accent,f′,13,false,false,-2,fall,fromAcute,r2,agree
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,6,ὑ,false,,S,,before accent,g′,15,false,false,2,rise,boundary,,
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,7,γρᾷ,true,,L,circ,accent,b♭′,18,false,false,3,rise,toAccent,r1,agree
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,8,χι,false,,S,,before accent,a′,17,false,false,-1,fall,fromCirc,r2,agree
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,9,ό,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 33,λῃζόμενος ὤλεθ᾽ ὑγρᾷ χιόνος,10,νος,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,0,σῷ,false,,L,circ,accent,f′,13,false,false,,,,,
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,1,ζε,true,,S,,after accent,e′,12,false,false,-1,fall,fromCirc,r2,agree
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,2,θε,false,,S,,before accent,f′,13,false,false,1,rise,boundary,,
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,3,όκ,false,,L,acute,accent,f′,13,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,4,τισ,false,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,5,τον,true,,L,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,6,Παλ,false,,L,,before accent,e′,12,false,false,0,level,boundary,,
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,7,λά,false,,S,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 34,σῷζε θεόκτιστον Παλλάδος,8,δος,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",0,σύν,true,,L,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",1,τε,true,,S,,after accent,b♭,6,false,false,,,,,
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",2,θε,false,,S,,before accent,d′,10,false,false,4,rise,boundary,,
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",3,ά,true,",",S,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",4,τό,false,,L,acute,accent,f′,13,false,false,1,rise,fromAccPause,r2,against
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",5,ξων,true,,L,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",6,δεσ,false,,L,,before accent,d′,10,false,false,0,level,boundary,,
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",7,πό,false,,S,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",8,τι,true,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",9,Κρη,false,,L,,before accent,d′,10,false,false,4,rise,boundary,,
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",10,σί,false,,S,acute,accent,e♭′,11,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 35,"σύν τε θεά, τόξων δεσπότι Κρησίων",11,ων,true,,L,,after accent,a,5,false,false,-6,fall,fromAcute,r2,agree
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,0,κυ,false,,S,,before accent,a,5,false,false,,,,,
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,1,δίσ,false,,L,acute,accent,b♭,6,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,2,τα,true,·,S,,after accent,b♭,6,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,3,καὶ,true,,L,grave,accent,d′,10,false,false,4,rise,pause,,
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,4,να,false,,S,,before accent,d′,10,false,false,0,level,fromGrave,r4,agree
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,5,έ,false,,S,acute,accent,e♭′,11,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,6,τας,true,,L,,after accent,e♭′,11,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,7,Δελ,false,,L,,before accent,d′,10,false,false,-1,fall,boundary,,
+DAGM 21,21 · 36,κυδίστα· καὶ ναέτας Δελφῶν,8,φῶν,true,,L,circ,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",0,συμ,false,,L,,before accent,-,,false,true,,,,,
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",1,βί,false,,S,acute,accent,-,,false,true,,,,,
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",2,οις,true,",",L,,after accent,a,5,false,false,,,,,
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",3,δώ,false,,L,acute,accent,d′,10,false,false,5,rise,pause,,
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",4,μα,false,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",5,σιν,true,,S,,after accent,b♭,6,false,false,0,level,post,r3,agree
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",6,ἀπ,false,,L,,before accent,a,5,false,false,-1,fall,boundary,,
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",7,ταίσ,false,,L,acute,accent,b♭,6,false,false,1,rise,toAccent,r1,agree
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",8,τους,true,",",L,,after accent,b♭,6,false,false,0,level,fromAcute,r2,level
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",9,Βάκ,false,,L,acute,accent,f′,13,false,false,7,rise,pause,,
+DAGM 21,21 · 37,"συμβίοις, δώμασιν ἀπταίστους, Βάκχου",10,χου,true,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",0,μό,false,,S,acute,accent,g′,15,false,false,,,,,
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",1,λε,false,,S,,after accent,e♭′,11,true,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",2,τε,true,,S,,after accent,e♭′,11,false,false,0,level,post,r3,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",3,προσ,false,,L,,before accent,e♭′,11,false,false,0,level,boundary,,
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",4,πό,false,,S,acute,accent,e♭′,11,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",5,λοι,false,,L,,after accent,d′,10,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",6,σι,true,",",S,,after accent,d′,10,true,false,0,level,post,r3,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",7,τάν,true,,L,acute,accent,d′,10,false,false,0,level,pause,,
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",8,τε,true,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",9,δο,false,,S,,before accent,d′,10,false,false,4,rise,boundary,,
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",10,ρίσ,false,,L,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",11,τεπ,false,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 38,"μόλετε προσπόλοισι, τάν τε δορίστεπτον",12,τον,true,,S,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,0,Ῥω,false,,L,,before accent,d′,10,false,false,,,,,
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,1,μαί,false,,L,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,2,ων,true,,L,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,3,ἀρ,false,,L,,before accent,a,5,false,false,-1,fall,boundary,,
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,4,χὰν,true,,S,grave,accent,a,5,false,false,0,level,toGrave,r1,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,5,αὔ,false,,L,acute,accent,b♭,6,false,false,1,rise,fromGrave,r4,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,6,ξετ᾽,true,,S,,after accent,g,3,false,false,-3,fall,fromAcute,r2,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,7,ἀ,false,,S,,before accent,g,3,false,false,0,level,boundary,,
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,8,γη,false,,L,,before accent,b♭,6,false,false,3,rise,pre,r1,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,9,ρά,false,,S,acute,accent,b♭,6,false,false,0,level,toAccent,r1,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,10,τῳ,true,,L,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,11,θάλ,false,,L,acute,accent,d′,10,false,false,5,rise,bndAccent,,
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,12,λου,false,,L,,after accent,-,,false,true,,,,,
+DAGM 21,21 · 39,Ῥωμαίων ἀρχὰν αὔξετ᾽ ἀγηράτῳ θάλλουσαν,13,σαν,true,,S,,after accent,-,,false,true,,,,,
+DAGM 23,23 · 1,"ὅσον ζῇς φαίνου,",0,ὅ,false,,S,acute,accent,a,5,false,false,,,,,
+DAGM 23,23 · 1,"ὅσον ζῇς φαίνου,",1,σον,true,,L,,after accent,e′,12,false,false,7,rise,fromAcute,r2,against
+DAGM 23,23 · 1,"ὅσον ζῇς φαίνου,",2,ζῇς,true,,L,circ,accent,e′,12,false,false,0,level,bndAccent,,
+DAGM 23,23 · 1,"ὅσον ζῇς φαίνου,",3,φαί,false,,L,acute,accent,c♯′ d′ e′,9 10 12,false,false,-3,fall,fromCirc,r2,agree
+DAGM 23,23 · 1,"ὅσον ζῇς φαίνου,",4,νου,true,",",L,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,0,μη,false,,L,,before accent,c♯′,9,false,false,,,,,
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,1,δὲν,true,,S,grave,accent,d′,10,false,false,1,rise,toGrave,r1,agree
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,2,ὅ,false,,S,acute,accent,e′,12,false,false,2,rise,fromGrave,r4,agree
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,3,λως,true,,L,,after accent,d′ c♯′,10 9,false,false,-2,fall,fromAcute,r2,agree
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,4,σὺ,true,,S,grave,accent,b,7,false,false,-2,fall,boundary,,
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,5,λυ,false,,L,,before accent,a,5,false,false,-2,fall,fromGrave,r4,against
+DAGM 23,23 · 2,μηδὲν ὅλως σὺ λυποῦ·,6,ποῦ,true,·,L,circ,accent,b g,7 3,false,false,2,rise,toAccent,r1,agree
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",0,πρὸς,true,,S,grave,accent,a,5,false,false,,,,,
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",1,ὀ,false,,S,,before accent,c♯′,9,false,false,4,rise,fromGrave,r4,agree
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",2,λί,false,,S,acute,accent,e′,12,false,false,3,rise,toAccent,r1,agree
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",3,γον,true,,S,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",4,ἐσ,false,,L,,before accent,c♯′ d′,9 10,false,false,-1,fall,boundary,,
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",5,τὶ,true,,S,grave,accent,c♯′,9,false,false,-1,fall,toGrave,r1,against
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",6,τὸ,true,,L,grave,accent,a,5,false,false,-4,fall,fromGrave,r4,against
+DAGM 23,23 · 3,"πρὸς ὀλίγον ἐστὶ τὸ ζῆν,",7,ζῆν,true,",",L,circ,accent,b g,7 3,false,false,2,rise,fromGrave,r4,agree
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,0,τὸ,true,,S,grave,accent,a,5,false,false,,,,,
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,1,τέ,false,,S,acute,accent,c♯′,9,false,false,4,rise,fromGrave,r4,agree
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,2,λος,true,,S,,after accent,b,7,false,false,-2,fall,fromAcute,r2,agree
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,3,ὁ,true,,S,,before accent,d′,10,false,false,3,rise,boundary,,
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,4,χρό,false,,S,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,5,νος,true,,S,,after accent,c♯′,9,false,false,-3,fall,fromAcute,r2,agree
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,6,ἀ,false,,S,,before accent,a,5,false,false,-4,fall,boundary,,
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,7,παι,false,,L,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 23,23 · 4,τὸ τέλος ὁ χρόνος ἀπαιτεῖ.,8,τεῖ,true,.,L,circ,accent,a f♯ e,5 2 0,false,false,0,level,toAccent,r1,agree
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",0,ἄ,false,,S,acute,accent,a,5,false,false,,,,,
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",1,ει,false,,L,,after accent,e′,12,false,false,7,rise,fromAcute,r2,against
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",2,δε,true,,S,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",3,Μοῦ,false,,L,circ,accent,g,3,false,false,-9,fall,bndAccent,,
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",4,σά,true,,S,acute,accent,g,3,false,false,0,level,fromCirc,r2,level
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",5,μοι,true,,L,,after accent,g,3,false,false,0,level,fromAcute,r2,level
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",6,φί,false,,S,acute,accent,a,5,false,false,2,rise,bndAccent,,
+DAGM 24,24 · 1,"ἄειδε Μοῦσά μοι φίλη,",7,λη,true,",",L,,after accent,a,5,false,false,0,level,fromAcute,r2,level
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",0,μολ,false,,L,,before accent,a,5,true,false,,,,,
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",1,πῆς,true,,L,circ,accent,a,5,true,false,0,level,toAccent,r1,agree
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",2,δ᾽ἐ,false,,S,,before accent,d′,10,true,false,5,rise,fromCirc,r2,against
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",3,μῆς,true,,L,circ,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",4,κα,false,,S,,before accent,g,3,false,false,-7,fall,fromCirc,r2,agree
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",5,τάρ,false,,L,acute,accent,c′,8,false,false,5,rise,toAccent,r1,agree
+DAGM 24,24 · 2,"μολπῆς δ᾽ ἐμῆς κατάρχου,",6,χου,true,",",L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,0,αὔ,false,,L,acute,accent,e′,12,false,false,,,,,
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,1,ρη,true,,L,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,2,δὲ,true,,S,grave,accent,e′,12,false,false,0,level,boundary,,
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,3,σῶν,true,,L,circ,accent,f′ e′,13 12,false,false,1,rise,fromGrave,r4,agree
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,4,ἀπ᾽,true,,S,,before accent,c♯′,9,false,false,-3,fall,fromFell,,
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,5,ἀλ,false,,L,,before accent,c♯′,9,false,false,0,level,pre,r1,agree
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,6,σέ,false,,S,acute,accent,d′,10,false,false,1,rise,toAccent,r1,agree
+DAGM 24,24 · 3,αὔρη δὲ σῶν ἀπ᾽ ἀλσέων,7,ων,true,,L,,after accent,d′,10,false,false,0,level,fromAcute,r2,level
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,0,ἐ,false,,S,,before accent,c′,8,false,false,,,,,
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,1,μὰς,true,,L,grave,accent,e′ c♯′,12 9,false,false,4,rise,toGrave,r1,agree
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,2,φρέ,false,,S,acute,accent,d′,10,false,false,1,rise,fromGrave,r4,agree
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,3,νας,true,,L,,after accent,g a,3 5,false,false,-7,fall,fromAcute,r2,agree
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,4,δο,false,,S,,before accent,b♭,6,false,false,1,rise,boundary,,
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,5,νεί,false,,L,acute,accent,c′,8,false,false,2,rise,toAccent,r1,agree
+DAGM 24,24 · 4,ἐμὰς φρένας δονείτω.,6,τω,true,.,L,,after accent,g a,3 5,false,false,-5,fall,fromAcute,r2,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",0,Καλ,false,,L,,before accent,a,5,false,false,,,,,
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",1,λι,false,,S,,before accent,b♭,6,false,false,1,rise,pre,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",2,ό,false,,S,acute,accent,c′,8,false,false,2,rise,toAccent,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",3,πει,false,,L,,after accent,b♭,6,false,false,-2,fall,fromAcute,r2,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",4,α,true,,S,,after accent,a,5,false,false,-1,fall,post,r3,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",5,σο,false,,S,,before accent,g,3,false,false,-2,fall,boundary,,
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",6,φά,true,",",L,acute,accent,a,5,false,false,2,rise,toAccent,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",7,Μου,false,,L,,before accent,g,3,false,false,-2,fall,fromAccPause,r2,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",8,σῶν,true,,L,circ,accent,c♯′ a,9 5,false,false,6,rise,toAccent,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",9,προ,false,,S,,before accent,a,5,false,false,0,level,fromFell,,
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",10,κα,false,,S,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",11,θα,false,,L,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",12,γέ,false,,S,acute,accent,a,5,false,false,0,level,toAccent,r1,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",13,τι,true,,S,,after accent,e,0,false,false,-5,fall,fromAcute,r2,agree
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",14,τερ,false,,L,,before accent,f,1,false,false,1,rise,boundary,,
+DAGM 25,25 · 5–6,"Καλλιόπεια σοφά, Μουσῶν προκαθαγέτι τερπνῶν,",15,πνῶν,true,",",L,circ,accent,g,3,false,false,2,rise,toAccent,r1,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",0,καὶ,true,,L,grave,accent,f,1,false,false,,,,,
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",1,σο,false,,S,,before accent,g,3,false,false,2,rise,fromGrave,r4,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",2,φὲ,true,,S,grave,accent,a,5,false,false,2,rise,toGrave,r1,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",3,μυσ,false,,L,,before accent,b♭,6,false,false,1,rise,fromGrave,r4,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",4,το,false,,S,,before accent,c′,8,false,false,2,rise,pre,r1,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",5,δό,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",6,τα,true,",",L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",7,Λα,false,,L,,before accent,c′,8,false,false,0,level,pause,,
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",8,τοῦς,true,,L,circ,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",9,γό,false,,S,acute,accent,f′,13,false,false,3,rise,fromCirc,r2,against
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",10,νε,true,",",S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",11,Δή,false,,L,acute,accent,d′,10,true,false,-2,fall,pause,,
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",12,λι,false,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",13,ε,true,,S,,after accent,b♭,6,false,false,-2,fall,post,r3,agree
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",14,Παι,false,,L,,before accent,a,5,false,false,-1,fall,boundary,,
+DAGM 25,25 · 7–8,"καὶ σοφὲ μυστοδότα, Λατοῦς γόνε, Δήλιε Παιάν,",15,άν,true,",",L,acute,accent,c′ d′,8 10,false,false,3,rise,toAccent,r1,agree
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,0,εὐ,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,1,με,false,,S,,before accent,d′,10,false,false,2,rise,pre,r1,agree
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,2,νεῖς,true,,L,circ,accent,e′ c′,12 8,false,false,2,rise,toAccent,r1,agree
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,3,πά,false,,L,acute,accent,d′,10,false,false,2,rise,fromFell,,
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,4,ρεσ,false,,S,,after accent,g,3,false,false,-7,fall,fromAcute,r2,agree
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,5,τέ,true,,L,acute,accent,a,5,false,false,2,rise,bndAccent,,
+DAGM 25,25 · 9,εὐμενεῖς πάρεστέ μοι.,6,μοι,true,.,L,,after accent,a,5,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",0,χι,false,,S,,before accent,a,5,false,false,,,,,
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",1,ο,false,,S,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",2,νο,false,,L,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",3,βλε,false,,S,,before accent,a,5,false,false,0,level,pre,r1,agree
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",4,φά,false,,S,acute,accent,d′,10,false,false,5,rise,toAccent,r1,agree
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",5,ρου,true,,L,,after accent,a,5,false,false,-5,fall,fromAcute,r2,agree
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",6,πά,false,,S,acute,accent,b♭,6,false,false,1,rise,bndAccent,,
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",7,τερ,true,,S,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",8,Ἀ,false,,L,,before accent,g,3,false,false,-2,fall,boundary,,
+DAGM 27,27 · 7,"χιονοβλεφάρου πάτερ Ἀοῦς,",9,οῦς,true,",",L,circ,accent,a,5,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,0,ῥο,false,,S,,before accent,g,3,false,false,,,,,
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,1,δό,false,,S,acute,accent,c′,8,false,false,5,rise,toAccent,r1,agree
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,2,εσ,false,,L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,3,σαν,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,4,ὃς,true,,S,grave,accent,c′,8,false,false,0,level,boundary,,
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,5,ἄν,false,,L,acute,accent,d′,10,false,false,2,rise,fromGrave,r4,agree
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,6,τυ,false,,S,,after accent,a,5,false,false,-5,fall,fromAcute,r2,agree
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,7,γα,true,,S,,after accent,g,3,false,false,-2,fall,post,r3,agree
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,8,πώ,false,,L,acute,accent,c′ d′,8 10,false,false,5,rise,bndAccent,,
+DAGM 27,27 · 8,ῥοδόεσσαν ὃς ἄντυγα πώλων,9,λων,true,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",0,πτα,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",1,νοῖς,true,,L,circ,accent,d′ c′,10 8,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",2,ὑπ᾽,true,,S,,before accent,d′,10,false,false,2,rise,fromFell,,
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",3,ἴ,false,,S,acute,accent,d′,10,false,false,0,level,toAccent,r1,agree
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",4,χνεσ,false,,L,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",5,σι,true,,S,,after accent,c′,8,false,false,2,rise,post,r3,against
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",6,δι,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",7,ώ,false,,L,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 9,"πτανοῖς ὑπ᾽ ἴχνεσσι διώκεις,",8,κεις,true,",",L,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,0,χρυ,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,1,σέαι,false,,L,acute,accent,e′ c′,12 8,false,false,4,rise,toAccent,r1,agree
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,2,σιν,true,,S,,after accent,e′,12,false,false,4,rise,fromAcute,r3,against
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,3,ἀ,false,,S,,before accent,d′,10,false,false,-2,fall,boundary,,
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,4,γαλ,false,,L,,before accent,c′,8,false,false,-2,fall,pre,r1,against
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,5,λό,false,,S,acute,accent,d′,10,true,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,6,με,false,,S,,after accent,d′,10,true,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,7,νος,true,,L,,after accent,c′,8,true,false,-2,fall,post,r3,agree
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,8,κό,false,,S,acute,accent,e′,12,false,false,4,rise,bndAccent,,
+DAGM 27,27 · 10,χρυσέαισιν ἀγαλλόμενος κόμαις,9,μαις,true,,L,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,0,πε,false,,S,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,1,ρὶ,true,,S,grave,accent,d′,10,false,false,2,rise,toGrave,r1,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,2,νῶ,false,,L,circ,accent,e′,12,false,false,2,rise,fromGrave,r4,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,3,τον,true,,S,,after accent,d′,10,false,false,-2,fall,fromCirc,r2,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,4,ἀ,false,,S,,before accent,c′,8,false,false,-2,fall,boundary,,
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,5,πεί,false,,L,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,6,ρι,false,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,7,τον,true,,S,,after accent,g,3,false,false,-3,fall,post,r3,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,8,οὐ,false,,L,,before accent,a,5,false,false,2,rise,boundary,,
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,9,ρα,false,,S,,before accent,b♭,6,false,false,1,rise,pre,r1,agree
+DAGM 27,27 · 11,περὶ νῶτον ἀπείριτον οὐρανοῦ,10,νοῦ,true,,L,circ,accent,b♭ a,6 5,false,false,0,level,toAccent,r1,agree
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,0,ἀκ,false,,L,,before accent,a b♭,5 6,false,false,,,,,
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,1,τῖ,false,,L,circ,accent,c′,8,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,2,να,true,,S,,after accent,a,5,false,false,-3,fall,fromCirc,r2,agree
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,3,πο,false,,S,,before accent,c′,8,false,false,3,rise,boundary,,
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,4,λύσ,false,,L,acute,accent,c′,8,false,false,0,level,toAccent,r1,agree
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,5,τρο,false,,S,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,6,φον,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,7,ἀμ,false,,L,,before accent,c′,8,false,false,0,level,boundary,,
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,8,πλέ,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 12,ἀκτῖνα πολύστροφον ἀμπλέκων,9,κων,true,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,0,αἴ,false,,L,acute,accent,d′,10,false,false,,,,,
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,1,γλας,true,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,2,πο,false,,S,,before accent,b♭,6,false,false,-2,fall,boundary,,
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,3,λυ,false,,S,,before accent,c′,8,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,4,δερ,false,,L,,before accent,d′,10,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,5,κέ,false,,S,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,6,α,true,,S,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,7,πά,false,,L,acute,accent,c′ b♭,8 6,false,false,-2,fall,bndAccent,,
+DAGM 27,27 · 13,αἴγλας πολυδερκέα πάναν,8,ναν,true,,L,,after accent,b♭ a,6 5,false,false,0,level,fromAcute,r3,agree
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",0,πε,false,,S,,before accent,a,5,false,false,,,,,
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",1,ρὶ,true,,S,grave,accent,b♭,6,false,false,1,rise,toGrave,r1,agree
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",2,γαῖ,false,,L,circ,accent,c′,8,false,false,2,rise,fromGrave,r4,agree
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",3,αν,true,,S,,after accent,c′,8,false,false,0,level,fromCirc,r2,level
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",4,ἅ,false,,S,acute,accent,c′,8,false,false,0,level,bndAccent,,
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",5,πα,false,,L,,after accent,a,5,false,false,-3,fall,fromAcute,r2,agree
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",6,σαν,true,,S,,after accent,f,1,false,false,-4,fall,post,r3,agree
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",7,ἑ,false,,S,,before accent,g,3,false,false,2,rise,boundary,,
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",8,λίσ,false,,L,acute,accent,c′,8,false,false,5,rise,toAccent,r1,agree
+DAGM 27,27 · 14,"περὶ γαῖαν ἅπασαν ἑλίσσων,",9,σων,true,",",L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,0,πο,false,,S,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,1,τα,false,,S,,before accent,d′,10,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,2,μοὶ,true,,L,grave,accent,e′,12,false,false,2,rise,toGrave,r1,agree
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,3,δὲ,true,,S,grave,accent,e′,12,false,false,0,level,fromGrave,r4,agree
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,4,σέ,false,,S,acute,accent,e′,12,true,false,0,level,fromGrave,r4,agree
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,5,θεν,true,,L,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,6,πυ,false,,S,,before accent,e′,12,false,false,0,level,boundary,,
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,7,ρὸς,true,,S,grave,accent,f′,13,false,false,1,rise,toGrave,r1,agree
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,8,ἀμ,false,,L,,before accent,d′,10,false,false,-3,fall,fromGrave,r4,against
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,9,βρό,false,,S,acute,accent,f′,13,false,false,3,rise,toAccent,r1,agree
+DAGM 27,27 · 15,ποταμοὶ δὲ σέθεν πυρὸς ἀμβρότου,10,του,true,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,0,τίκ,false,,L,acute,accent,b♭,6,false,false,,,,,
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,1,του,false,,L,,after accent,c′,8,false,false,2,rise,fromAcute,r2,against
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,2,σιν,true,,S,,after accent,d′,10,false,false,2,rise,post,r3,against
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,3,ἐ,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,4,πή,false,,L,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,5,ρα,false,,S,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,6,τον,true,,S,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,7,ἁ,false,,L,,before accent,b♭,6,false,false,-2,fall,boundary,,
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,8,μέ,false,,S,acute,accent,d′,10,true,false,4,rise,toAccent,r1,agree
+DAGM 27,27 · 16,τίκτουσιν ἐπήρατον ἁμέραν.,9,ραν,true,.,L,,after accent,a,5,true,false,-5,fall,fromAcute,r2,agree
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,0,σοὶ,true,,L,grave,accent,a,5,false,false,,,,,
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,1,μὲν,true,,L,grave,accent,g,3,false,false,-2,fall,fromGrave,r4,against
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,2,χο,false,,S,,before accent,a,5,false,false,2,rise,fromGrave,r4,agree
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,3,ρὸς,true,,S,grave,accent,b♭,6,false,false,1,rise,toGrave,r1,agree
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,4,εὔ,false,,L,acute,accent,c′,8,false,false,2,rise,fromGrave,r4,agree
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,5,δι,false,,S,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,6,ος,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,7,ἀσ,false,,L,,before accent,b♭,6,false,false,-2,fall,boundary,,
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,8,τέ,false,,S,acute,accent,b♭,6,false,false,0,level,toAccent,r1,agree
+DAGM 27,27 · 17,σοὶ μὲν χορὸς εὔδιος ἀστέρων,9,ρων,true,,L,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,0,κατ᾽,true,,S,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,1,Ὄ,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,2,λυμ,false,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,3,πον,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,4,ἄ,false,,S,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,5,νακ,false,,L,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,6,τα,true,,S,,after accent,c′,8,false,false,2,rise,post,r3,against
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,7,χο,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,8,ρεύ,false,,L,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 18,κατ᾽ Ὄλυμπον ἄνακτα χορεύει,9,ει,true,,L,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,0,ἄ,false,,S,acute,accent,e′,12,false,false,,,,,
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,1,νε,false,,S,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,2,τον,true,,L,,after accent,c′,8,false,false,-4,fall,post,r3,agree
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,3,μέ,false,,S,acute,accent,e′,12,false,false,4,rise,bndAccent,,
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,4,λος,true,,S,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,5,αἰ,false,,L,,before accent,c′,8,false,false,-4,fall,boundary,,
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,6,ὲν,true,,S,grave,accent,e′,12,false,false,4,rise,toGrave,r1,agree
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,7,ἀ,false,,S,,before accent,d′,10,false,false,-2,fall,fromGrave,r4,against
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,8,εί,false,,L,acute,accent,f′,13,false,false,3,rise,toAccent,r1,agree
+DAGM 27,27 · 19,ἄνετον μέλος αἰὲν ἀείδων,9,δων,true,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,0,Φοι,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,1,βη,false,,L,,before accent,d′,10,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,2,ΐ,false,,S,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,3,δι,true,,S,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,4,τερ,false,,L,,before accent,c′,8,false,false,-4,fall,boundary,,
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,5,πό,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,6,με,false,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,7,νος,true,,L,,after accent,g,3,false,false,-3,fall,post,r3,agree
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,8,λύ,false,,S,acute,accent,e′,12,false,false,9,rise,bndAccent,,
+DAGM 27,27 · 20,Φοιβηΐδι τερπόμενος λύραι,9,ραι,true,,L,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,0,γλαυ,false,,L,,before accent,a b♭,5 6,false,false,,,,,
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,1,κὰ,true,,L,grave,accent,c′,8,false,false,2,rise,toGrave,r1,agree
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,2,δὲ,true,,S,grave,accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,3,πά,false,,S,acute,accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,4,ροι,false,,L,,after accent,a,5,false,false,-3,fall,fromAcute,r2,agree
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,5,θε,true,,S,,after accent,b♭,6,false,false,1,rise,post,r3,against
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,6,Σε,false,,S,,before accent,c′,8,false,false,2,rise,boundary,,
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,7,λά,false,,L,acute,accent,c′ d′,8 10,false,false,0,level,toAccent,r1,agree
+DAGM 27,27 · 21,γλαυκὰ δὲ πάροιθε Σελάνα,8,να,true,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,0,χρό,false,,S,acute,accent,d′,10,false,false,,,,,
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,1,νον,true,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,2,ὥ,false,,L,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,3,ρι,false,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,4,ον,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,5,ἁ,false,,L,,before accent,b♭,6,false,false,-2,fall,boundary,,
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,6,γε,false,,S,,before accent,c′,8,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,7,μο,false,,S,,before accent,d′,10,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,8,νεύ,false,,L,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 22,χρόνον ὥριον ἁγεμονεύει,9,ει,true,,L,,after accent,e′,12,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,0,λευ,false,,L,,before accent,c′ d′,8 10,false,false,,,,,
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,1,κῶν,true,,L,circ,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,2,ὑ,false,,S,,before accent,d′,10,false,false,-2,fall,fromCirc,r2,agree
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,3,πὸ,true,,S,grave,accent,c′,8,false,false,-2,fall,toGrave,r1,against
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,4,σύρ,false,,L,acute,accent,d′,10,false,false,2,rise,fromGrave,r4,agree
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,5,μα,false,,S,,after accent,g,3,false,false,-7,fall,fromAcute,r2,agree
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,6,σι,true,,S,,after accent,a,5,false,false,2,rise,post,r3,against
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,7,μόσ,false,,L,acute,accent,b♭ c′ b♭,6 8 6,false,false,1,rise,bndAccent,,
+DAGM 27,27 · 23,λευκῶν ὑπὸ σύρμασι μόσχων·,8,χων,true,·,L,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,0,γά,false,,S,acute,accent,a,5,false,false,,,,,
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,1,νυ,false,,S,,after accent,a,5,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,2,ται,true,,L,,after accent,a,5,false,false,0,level,post,r3,agree
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,3,δέ,true,,S,acute,accent,a,5,false,false,0,level,bndAccent,,
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,4,τέ,true,,S,acute,accent,a,5,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,5,σοι,true,,L,,after accent,a,5,false,false,0,level,fromAcute,r2,level
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,6,νό,false,,S,acute,accent,b♭,6,false,false,1,rise,bndAccent,,
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,7,ος,true,,S,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,8,εὐ,false,,L,,before accent,b♭ g,6 3,false,false,1,rise,boundary,,
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,9,με,false,,S,,before accent,b♭,6,false,false,3,rise,pre,r1,agree
+DAGM 27,27 · 24,γάνυται δέ τέ σοι νόος εὐμενὴς,10,νὴς,true,,L,grave,accent,c′,8,false,false,2,rise,toGrave,r1,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,0,πο,false,,S,,before accent,c′,8,false,false,,,,,
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,1,λυ,false,,S,,before accent,d′,10,false,false,2,rise,pre,r1,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,2,εί,false,,L,acute,accent,e′,12,false,false,2,rise,toAccent,r1,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,3,μο,false,,S,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,4,να,true,,S,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,5,κόσ,false,,L,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,6,μον,true,,S,,after accent,g,3,false,false,-7,fall,fromAcute,r2,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,7,ἑ,false,,S,,before accent,a,5,false,false,2,rise,boundary,,
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,8,λίσ,false,,L,acute,accent,b♭ c′ b♭,6 8 6,false,false,1,rise,toAccent,r1,agree
+DAGM 27,27 · 25,πολυείμονα κόσμον ἑλίσσων.,9,σων,true,.,L,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",0,Νέ,false,,S,acute,accent,d′,10,false,false,,,,,
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",1,με,false,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",2,σι,true,,L,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",3,πτε,false,,S,,before accent,c′,8,false,false,0,level,boundary,,
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",4,ρό,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",5,εσ,false,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",6,σα,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",7,βί,false,,S,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",8,ου,true,,L,,after accent,a,5,false,false,-5,fall,fromAcute,r2,agree
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",9,ῥο,false,,S,,before accent,b♭,6,false,false,1,rise,boundary,,
+DAGM 28,28 · 1,"Νέμεσι πτερόεσσα βίου ῥοπά,",10,πά,true,",",L,acute,accent,c′,8,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",0,κυ,false,,S,,before accent,g,3,false,false,,,,,
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",1,α,false,,S,,before accent,c′,8,false,false,5,rise,pre,r1,agree
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",2,νῶ,false,,L,circ,accent,e′,12,false,false,4,rise,toAccent,r1,agree
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",3,πι,true,,S,,after accent,e′,12,false,false,0,level,fromCirc,r2,level
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",4,θε,false,,S,,before accent,e′,12,false,false,0,level,boundary,,
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",5,ά,true,",",L,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",6,θύ,false,,S,acute,accent,f′,13,false,false,1,rise,fromAccPause,r2,against
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",7,γα,false,,S,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",8,τερ,true,,L,,after accent,d′,10,false,false,-2,fall,post,r3,agree
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",9,Δί,false,,S,acute,accent,e′,12,false,false,2,rise,bndAccent,,
+DAGM 28,28 · 2,"κυανῶπι θεά, θύγατερ Δίκας,",10,κας,true,",",L,,after accent,c′,8,false,false,-4,fall,fromAcute,r2,agree
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,0,ἃ,true,,L,grave,accent,c′,8,false,false,,,,,
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,1,κοῦ,false,,L,circ,accent,g′,15,false,false,7,rise,fromGrave,r4,agree
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,2,φα,true,,S,,after accent,g′,15,false,false,0,level,fromCirc,r2,level
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,3,φρυ,false,,S,,before accent,g′,15,false,false,0,level,boundary,,
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,4,ά,false,,L,acute,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,5,γμα,false,,S,,after accent,f′,13,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,6,τα,true,,S,,after accent,e′,12,false,false,-1,fall,post,r3,agree
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,7,θνα,false,,L,,before accent,f′,13,false,false,1,rise,boundary,,
+DAGM 28,28 · 3,ἃ κοῦφα φρυάγματα θνατῶν,8,τῶν,true,,L,circ,accent,g′,15,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",0,ἐ,false,,S,,before accent,g′,15,false,false,,,,,
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",1,πέ,false,,S,acute,accent,g′,15,false,false,0,level,toAccent,r1,agree
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",2,χεις,true,,L,,after accent,c′,8,false,false,-7,fall,fromAcute,r2,agree
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",3,ἀ,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",4,δά,false,,S,acute,accent,g′,15,false,false,5,rise,toAccent,r1,agree
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",5,μαν,false,,L,,after accent,e′,12,false,false,-3,fall,fromAcute,r2,agree
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",6,τι,true,,S,,after accent,f′,13,false,false,1,rise,post,r3,against
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",7,χα,false,,S,,before accent,d′,10,false,false,-3,fall,boundary,,
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",8,λι,false,,L,,before accent,c′,8,false,false,-2,fall,pre,r1,against
+DAGM 28,28 · 4,"ἐπέχεις ἀδάμαντι χαλινῷ,",9,νῷ,true,",",L,circ,accent,d′ c′,10 8,true,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,0,ἔχ,false,,L,acute,accent,c′,8,false,false,,,,,
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,1,θου,false,,L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,2,σα,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,3,δ᾽ὕ,false,,S,acute,accent,c′,8,false,false,0,level,bndAccent,,
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,4,βριν,true,,L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,5,ὀ,false,,S,,before accent,c′,8,false,false,0,level,boundary,,
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,6,λο,false,,S,,before accent,c′,8,false,false,0,level,pre,r1,agree
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,7,ὰν,true,,L,grave,accent,c′,8,false,false,0,level,toGrave,r1,agree
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,8,βρο,false,,S,,before accent,a,5,false,false,-3,fall,fromGrave,r4,against
+DAGM 28,28 · 5,ἔχθουσα δ᾽ ὕβριν ὀλοὰν βροτῶν,9,τῶν,true,,L,circ,accent,c′ g,8 3,false,false,3,rise,toAccent,r1,agree
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,0,μέ,false,,S,acute,accent,b♭,6,false,false,,,,,
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,1,λα,false,,S,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,2,να,true,,L,,after accent,g,3,false,false,-2,fall,post,r3,agree
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,3,φθό,false,,S,acute,accent,b♭,6,false,false,3,rise,bndAccent,,
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,4,νον,true,,S,,after accent,b♭,6,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,5,ἐκ,false,,L,,before accent,c′,8,true,false,2,rise,boundary,,
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,6,τὸς,true,,S,grave,accent,d′,10,true,false,2,rise,toGrave,r1,agree
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,7,ἐ,false,,S,,before accent,b♭,6,true,false,-4,fall,fromGrave,r4,against
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,8,λαύ,false,,L,acute,accent,c′,8,true,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 6,μέλανα φθόνον ἐκτὸς ἐλαύνεις.,9,νεις,true,.,L,,after accent,c′,8,true,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,0,ὑ,false,,S,,before accent,f,1,false,false,,,,,
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,1,πὸ,true,,S,grave,accent,g,3,false,false,2,rise,toGrave,r1,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,2,σὸν,true,,L,grave,accent,a,5,false,false,2,rise,fromGrave,r4,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,3,τρο,false,,S,,before accent,g,3,false,false,-2,fall,fromGrave,r4,against
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,4,χὸν,true,,S,grave,accent,d′,10,true,false,7,rise,toGrave,r1,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,5,ἄσ,false,,L,acute,accent,d′,10,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,6,τα,false,,S,,after accent,a,5,false,false,-5,fall,fromAcute,r2,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,7,τον,true,,S,,after accent,g,3,false,false,-2,fall,post,r3,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,8,ἀσ,false,,L,,before accent,b♭,6,false,false,3,rise,boundary,,
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,9,τι,false,,S,,before accent,c′,8,false,false,2,rise,pre,r1,agree
+DAGM 28,28 · 7,ὑπὸ σὸν τροχὸν ἄστατον ἀστιβῆ,10,βῆ,true,,L,circ,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",0,χα,false,,S,,before accent,e′,12,false,false,,,,,
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",1,ρο,false,,S,,before accent,f′,13,false,false,1,rise,pre,r1,agree
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",2,πὰ,true,,L,grave,accent,g′,15,false,false,2,rise,toGrave,r1,agree
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",3,με,false,,S,,before accent,e′,12,false,false,-3,fall,fromGrave,r4,against
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",4,ρό,false,,S,acute,accent,e′,12,true,false,0,level,toAccent,r1,agree
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",5,πων,true,,L,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",6,στρέ,false,,S,acute,accent,d′,10,false,false,0,level,bndAccent,,
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",7,φε,false,,S,,after accent,d′,10,true,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",8,ται,true,,L,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",9,τύ,false,,S,acute,accent,e′,12,false,false,4,rise,bndAccent,,
+DAGM 28,28 · 8,"χαροπὰ μερόπων στρέφεται τύχα,",10,χα,true,",",L,,after accent,c′,8,false,false,-4,fall,fromAcute,r2,agree
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",0,λή,false,,L,acute,accent,c′,8,false,false,,,,,
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",1,θου,false,,L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",2,σα,true,,S,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",3,δὲ,true,,S,grave,accent,c′,8,false,false,0,level,boundary,,
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",4,πὰρ,true,,L,grave,accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",5,πό,false,,S,acute,accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",6,δα,true,,S,,after accent,b♭,6,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",7,βαί,false,,L,acute,accent,c′ a,8 5,false,false,2,rise,bndAccent,,
+DAGM 28,28 · 9,"λήθουσα δὲ πὰρ πόδα βαίνεις,",8,νεις,true,",",L,,after accent,a g,5 3,false,false,0,level,fromAcute,r3,agree
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,0,γαυ,false,,L,,before accent,f,1,false,false,,,,,
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,1,ρού,false,,L,acute,accent,g,3,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,2,με,false,,S,,after accent,f,1,true,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,3,νον,true,,S,,after accent,f,1,true,false,0,level,post,r3,agree
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,4,αὐ,false,,L,,before accent,c′,8,false,false,7,rise,boundary,,
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,5,χέ,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,6,να,true,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,7,κλί,false,,L,acute,accent,c′,8,false,false,2,rise,bndAccent,,
+DAGM 28,28 · 10,γαυρούμενον αὐχένα κλίνεις.,8,νεις,true,.,L,,after accent,c′,8,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",0,ὑ,false,,S,,before accent,f,1,false,false,,,,,
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",1,πὸ,true,,S,grave,accent,g,3,false,false,2,rise,toGrave,r1,agree
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",2,πῆ,false,,L,circ,accent,b♭,6,false,false,3,rise,fromGrave,r4,agree
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",3,χυν,true,,S,,after accent,a,5,false,false,-1,fall,fromCirc,r2,agree
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",4,ἀ,false,,S,,before accent,g,3,false,false,-2,fall,boundary,,
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",5,εὶ,true,,L,grave,accent,b♭,6,false,false,3,rise,toGrave,r1,agree
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",6,βί,false,,S,acute,accent,b♭,6,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",7,ο,false,,S,,after accent,a,5,false,false,-1,fall,fromAcute,r2,agree
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",8,τον,true,,L,,after accent,b♭,6,false,false,1,rise,post,r3,against
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",9,με,false,,S,,before accent,c′,8,false,false,2,rise,boundary,,
+DAGM 28,28 · 11,"ὑπὸ πῆχυν ἀεὶ βίοτον μετρεῖς,",10,τρεῖς,true,",",L,circ,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,0,νεύ,false,,L,acute,accent,g′,15,false,false,,,,,
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,1,εις,true,,L,,after accent,c′,8,false,false,-7,fall,fromAcute,r2,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,2,δ᾽ὑ,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,3,πὸ,true,,S,grave,accent,e′,12,false,false,2,rise,toGrave,r1,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,4,κόλ,false,,L,acute,accent,f′,13,false,false,1,rise,fromGrave,r4,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,5,πον,true,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,6,ὀ,false,,S,,before accent,c′,8,true,false,-2,fall,boundary,,
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,7,φρῦν,true,,L,circ,accent,c′,8,true,false,0,level,toAccent,r1,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,8,ἀ,false,,S,,before accent,g,3,true,false,-5,fall,fromCirc,r2,agree
+DAGM 28,28 · 12,νεύεις δ᾽ ὑπὸ κόλπον ὀφρῦν ἀεὶ,9,εὶ,true,,L,grave,accent,c′,8,true,false,5,rise,toGrave,r1,agree
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,0,ζυ,false,,S,,before accent,g,3,false,false,,,,,
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,1,γὸν,true,,L,grave,accent,c′,8,false,false,5,rise,toGrave,r1,agree
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,2,με,false,,S,,before accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,3,τὰ,true,,S,grave,accent,c′,8,false,false,0,level,toGrave,r1,agree
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,4,χεῖ,false,,L,circ,accent,b♭,6,false,false,-2,fall,fromGrave,r4,against
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,5,ρα,true,,S,,after accent,a,5,false,false,-1,fall,fromCirc,r2,agree
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,6,κρα,false,,S,,before accent,c′,8,false,false,3,rise,boundary,,
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,7,τοῦ,false,,L,circ,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 13,ζυγὸν μετὰ χεῖρα κρατοῦσα.,8,σα,true,.,S,,after accent,d′,10,false,false,0,level,fromCirc,r2,level
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,0,ἵ,false,,L,acute,accent,f′,13,false,false,,,,,
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,1,λη,false,,L,,after accent,f′,13,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,2,θι,true,,S,,after accent,f′,13,false,false,0,level,post,r3,agree
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,3,μά,false,,S,acute,accent,f′,13,false,false,0,level,bndAccent,,
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,4,και,false,,L,,after accent,e′,12,false,false,-1,fall,fromAcute,r2,agree
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,5,ρα,true,,S,,after accent,e′,12,false,false,0,level,post,r3,agree
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,6,δι,false,,S,,before accent,d′,10,false,false,-2,fall,boundary,,
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,7,κασ,false,,L,,before accent,c′,8,false,false,-2,fall,pre,r1,against
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,8,πό,false,,S,acute,accent,d′,10,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 14,ἵληθι μάκαιρα δικασπόλε,9,λε,true,,S,,after accent,b♭,6,false,false,-4,fall,fromAcute,r2,agree
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,0,Νέ,false,,S,acute,accent,f′,13,false,false,,,,,
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,1,με,false,,S,,after accent,f′,13,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,2,σι,true,,L,,after accent,f′,13,false,false,0,level,post,r3,agree
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,3,πτε,false,,S,,before accent,e′,12,false,false,-1,fall,boundary,,
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,4,ρό,false,,S,acute,accent,e′,12,false,false,0,level,toAccent,r1,agree
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,5,εσ,false,,L,,after accent,d′,10,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,6,σα,true,,S,,after accent,c′,8,false,false,-2,fall,post,r3,agree
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,7,βί,false,,S,acute,accent,d′,10,false,false,2,rise,bndAccent,,
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,8,ου,true,,L,,after accent,d′,10,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,9,ῥο,false,,S,,before accent,e′,12,false,false,2,rise,boundary,,
+DAGM 28,28 · 15,Νέμεσι πτερόεσσα βίου ῥοπά.,10,πά,true,.,L,acute,accent,c′,8,false,false,-4,fall,toAccent,r1,against
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",0,Νέ,false,,S,acute,accent,d′,10,false,false,,,,,
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",1,με,false,,S,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",2,σιν,true,,L,,after accent,c′,8,false,false,0,level,post,r3,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",3,θε,false,,S,,before accent,c′,8,true,false,0,level,boundary,,
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",4,ὸν,true,,S,grave,accent,c′,8,true,false,0,level,toGrave,r1,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",5,ᾄ,false,,L,acute,accent,d′,10,true,false,2,rise,fromGrave,r4,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",6,δο,false,,S,,after accent,c′,8,true,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",7,μεν,true,,S,,after accent,a,5,true,false,-3,fall,post,r3,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",8,ἀφ,false,,L,,before accent,b♭,6,true,false,1,rise,boundary,,
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",9,θί,false,,S,acute,accent,c′,8,true,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 16,"Νέμεσιν θεὸν ᾄδομεν ἀφθίταν,",10,ταν,true,",",L,,after accent,c′,8,true,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,0,Νί,false,,L,acute,accent,e′,12,false,false,,,,,
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,1,κην,true,,L,,after accent,c′,8,false,false,-4,fall,fromAcute,r2,agree
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,2,τα,false,,S,,before accent,d′,10,false,false,2,rise,boundary,,
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,3,νυ,false,,S,,before accent,e′,12,false,false,2,rise,pre,r1,agree
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,4,σίπ,false,,L,acute,accent,f′,13,false,false,1,rise,toAccent,r1,agree
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,5,τε,false,,S,,after accent,d′,10,false,false,-3,fall,fromAcute,r2,agree
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,6,ρον,true,,S,,after accent,d′,10,false,false,0,level,post,r3,agree
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,7,ὀ,false,,L,,before accent,c′,8,false,false,-2,fall,boundary,,
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,8,βρί,false,,S,acute,accent,e′,12,false,false,4,rise,toAccent,r1,agree
+DAGM 28,28 · 17,Νίκην τανυσίπτερον ὀβρίμαν,9,μαν,true,,L,,after accent,c′,8,false,false,-4,fall,fromAcute,r2,agree
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",0,νη,false,,L,,before accent,c′,8,false,false,,,,,
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",1,μερ,false,,L,,before accent,c′,8,false,false,0,level,pre,r1,agree
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",2,τέ,false,,S,acute,accent,g′,15,false,false,7,rise,toAccent,r1,agree
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",3,α,true,,S,,after accent,g′,15,false,false,0,level,fromAcute,r2,level
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",4,καὶ,true,,L,grave,accent,g′,15,false,false,0,level,boundary,,
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",5,πά,false,,S,acute,accent,g′,15,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",6,ρε,false,,S,,after accent,e′,12,false,false,-3,fall,fromAcute,r2,agree
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",7,δρον,true,,L,,after accent,f′,13,false,false,1,rise,post,r3,against
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",8,Δί,false,,S,acute,accent,g′,15,false,false,2,rise,bndAccent,,
+DAGM 28,28 · 18,"νημερτέα καὶ πάρεδρον Δίκας,",9,κας,true,",",L,,after accent,c′,8,false,false,-7,fall,fromAcute,r2,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,0,ἃ,true,,L,grave,accent,b♭,6,false,false,,,,,
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,1,τὰν,true,,L,grave,accent,c′,8,false,false,2,rise,fromGrave,r4,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,2,με,false,,S,,before accent,c′,8,false,false,0,level,fromGrave,r4,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,3,γα,false,,S,,before accent,c′,8,false,false,0,level,pre,r1,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,4,λα,false,,L,,before accent,c′,8,false,false,0,level,pre,r1,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,5,νο,false,,S,,before accent,a,5,false,false,-3,fall,pre,r1,against
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,6,ρί,false,,S,acute,accent,d′,10,true,false,5,rise,toAccent,r1,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,7,αν,true,,L,,after accent,c′,8,false,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,8,βρο,false,,S,,before accent,b♭,6,false,false,-2,fall,boundary,,
+DAGM 28,28 · 19,ἃ τὰν μεγαλανορίαν βροτῶν,9,τῶν,true,,L,circ,accent,c′,8,false,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,0,νε,false,,S,,before accent,e′,12,false,false,,,,,
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,1,με,false,,S,,before accent,f′,13,true,false,1,rise,pre,r1,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,2,σῶ,false,,L,circ,accent,g′,15,true,false,2,rise,toAccent,r1,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,3,σα,true,,S,,after accent,e′,12,true,false,-3,fall,fromCirc,r2,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,4,φέ,false,,S,acute,accent,e′,12,true,false,0,level,bndAccent,,
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,5,ρεις,true,,L,,after accent,d′,10,true,false,-2,fall,fromAcute,r2,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,6,κα,false,,S,,before accent,d′,10,true,false,0,level,boundary,,
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,7,τὰ,true,,S,grave,accent,d′,10,true,false,0,level,toGrave,r1,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,8,Ταρ,false,,L,,before accent,c′,8,true,false,-2,fall,fromGrave,r4,against
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,9,τά,false,,S,acute,accent,e′,12,true,false,4,rise,toAccent,r1,agree
+DAGM 28,28 · 20,νεμεσῶσα φέρεις κατὰ Ταρτάρου.,10,ρου,true,.,L,,after accent,c′,8,true,false,-4,fall,fromAcute,r2,agree

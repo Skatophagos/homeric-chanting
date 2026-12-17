@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Singing Homer by the Accent</title>
+<meta name="description" content="A probability model of how Homer may have been sung: the hexameter gives the rhythm, the word accents the rises and falls. Four- and seven-note scales, with the rules checked against seven notated Greek pieces and a step model learned from them.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Singing Homer by the Accent">
+<meta property="og:description" content="The hexameter gives the rhythm, the word accents the rises and falls: every note's probability, syllable by syllable, with the rules tested on seven notated pieces (DAGM 20–28).">
+<meta property="og:url" content="https://koprophagos.neocities.org/homeric-chanting">
+<meta property="og:image" content="https://raw.githubusercontent.com/Skatophagos/homeric-chanting/main/homeric-chanting-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Iliad 1.1 on the four-note scale: the probability of each note above each syllable, with the most likely melody drawn through it">
+<!-- Code: MIT licence, https://github.com/Skatophagos/homeric-chanting. Fonts (GFS Didot, Gentium Book Plus,
+     IBM Plex Sans and Mono) are embedded under the SIL Open Font License 1.1. Transcriptions read from
+     Pöhlmann & West, Documents of Ancient Greek Music (2001): ancient texts and note values only. -->
+<style>
+/*FONTS*/
+</style>
+<style>
+/* Layout idea: verses as inscribed lines, each with its probability "notation" set above the syllables,
+   like the notes written over the text on the Delphic stones; controls and the inspector sit in a side rail. */
+:root {
+  --bg: #E7EAE8;
+  --surface: #F5F6F4;
+  --ink: #1B252C;
+  --muted: #5B6870;
+  --rule: #C7CECE;
+  --accent: #2A5D8C;
+  --mark: #A8731A;
+  --display: "GFS Didot", "Gentium Book Plus", "Noto Serif", "Times New Roman", "Palatino Linotype", serif;
+  --greek: "Gentium Book Plus", "GFS Didot", "Noto Serif", "Times New Roman", "Palatino Linotype", serif;
+  --ui: "IBM Plex Sans", system-ui, -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161A; --surface: #182026; --ink: #E2E7E6; --muted: #93A0A7; --rule: #2E3A41;
+    --accent: #7FAEDC; --mark: #DFAA4C; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161A; --surface: #182026; --ink: #E2E7E6; --muted: #93A0A7; --rule: #2E3A41;
+  --accent: #7FAEDC; --mark: #DFAA4C; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--ui); font-size: 15px; line-height: 1.5; }
+button, select, input, textarea { font: inherit; color: inherit; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+
+.wrap { max-width: 1320px; margin: 0 auto; padding: 20px 24px 64px; }
+header.top { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
+.brand h1 { font-family: var(--display); font-weight: 400; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; margin: 0; letter-spacing: 0.01em; text-wrap: balance; }
+.brand h1 .gr { font-family: var(--display); color: var(--muted); font-size: 0.62em; display: block; margin-top: 6px; letter-spacing: 0.04em; }
+.brand p { margin: 8px 0 0; color: var(--muted); max-width: 70ch; }
+.lang { display: inline-flex; border: 1px solid var(--rule); border-radius: 999px; overflow: hidden; }
+.lang button { border: 0; background: transparent; padding: 4px 12px; cursor: pointer; color: var(--muted); }
+.lang button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding: 14px 0; }
+.field { display: flex; align-items: center; gap: 8px; }
+.field > label, .lbl { color: var(--muted); font-size: 13px; }
+select, input[type="text"], textarea { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 5px 8px; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 7px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: transparent; padding: 5px 11px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+.btn { border: 1px solid var(--rule); background: var(--surface); border-radius: 7px; padding: 5px 12px; cursor: pointer; }
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn.small { padding: 2px 8px; font-size: 13px; }
+
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.tile { text-align: left; border: 1px solid var(--rule); background: var(--surface); border-radius: 10px; padding: 12px 14px; cursor: pointer; display: grid; gap: 4px; }
+.tile[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }
+.tile .t1 { font-weight: 600; }
+.tile .t2 { color: var(--muted); font-size: 13px; font-family: var(--mono); }
+.tile .big { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 14px; }
+.tile .big b { font-size: 22px; font-weight: 500; }
+
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 22px; align-items: start; }
+@media (max-width: 980px) { .layout { grid-template-columns: 1fr; } .rail { position: static !important; } }
+
+.verse { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px 12px; margin-bottom: 14px; }
+.verse.playing { border-color: var(--mark); }
+.vhead { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+.vref { font-family: var(--mono); font-size: 12px; color: var(--muted); min-width: 4.5em; }
+.vtext { font-family: var(--display); font-size: 22px; line-height: 1.3; flex: 1 1 380px; }
+.vctl { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.vctl select { font-size: 13px; padding: 3px 6px; }
+.vctl input.feet { width: 6.5em; font-family: var(--mono); font-size: 13px; padding: 3px 6px; letter-spacing: 0.08em; }
+.gridbox { overflow-x: auto; margin-top: 8px; }
+.gridbox svg { display: block; }
+.gridbox svg:focus:not(:focus-visible) { outline: none; }
+.gridbox svg:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; border-radius: 4px; }
+.vstats { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.vstats .warn { color: var(--mark); font-weight: 600; }
+.chip { display: inline-block; border: 1px solid var(--rule); border-radius: 999px; padding: 0 8px; font-size: 12px; }
+.err { color: var(--mark); margin-top: 8px; }
+
+/* SVG */
+.cell { fill: var(--accent); }
+.cell.zero { fill: none; }
+.hatch { stroke: var(--muted); stroke-opacity: 0.28; stroke-width: 1; }
+.rowline { stroke: var(--rule); stroke-width: 1; }
+.footline { stroke: var(--rule); stroke-width: 1; }
+.caes { stroke: var(--mark); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.notebar { fill: var(--ink); }
+.notebar.fixed { fill: var(--mark); }
+.link { stroke: var(--ink); stroke-width: 1.4; fill: none; opacity: 0.75; }
+.fixring { fill: none; stroke: var(--mark); stroke-width: 2; }
+.notelab { font-family: var(--mono); font-size: 11px; fill: var(--muted); }
+.notelab.anchor { fill: var(--ink); font-weight: 500; }
+.syl { font-family: var(--greek); font-size: 15px; fill: var(--ink); }
+.syl.acc { font-weight: 700; }
+.qm { font-family: var(--greek); font-size: 13px; fill: var(--muted); }
+.qm.caesm { fill: var(--mark); font-weight: 700; }
+.unitline { stroke: var(--muted); stroke-width: 1.2; }
+.unitpeak { fill: var(--muted); font-family: var(--greek); font-size: 14px; }
+.hit { fill: transparent; cursor: pointer; }
+.colhl { fill: var(--accent); opacity: 0.07; }
+.cursor { fill: none; stroke: var(--mark); stroke-width: 1.5; }
+.playhead { fill: var(--mark); opacity: 0.22; }
+
+/* rail */
+.rail { position: sticky; top: 12px; display: grid; gap: 12px; max-height: calc(100vh - 24px); overflow: auto; padding-right: 2px; }
+.panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; padding: 12px 14px; }
+.panel h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 8px; font-weight: 600; }
+details.panel > summary { cursor: pointer; list-style: none; }
+details.panel > summary::-webkit-details-marker { display: none; }
+details.panel > summary h2 { display: inline; }
+details.panel > summary::after { content: "▾"; float: right; color: var(--muted); }
+details.panel:not([open]) > summary::after { content: "▸"; }
+.insp-syl { font-family: var(--greek); font-size: 26px; line-height: 1.1; }
+.insp-dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 13px; margin: 8px 0; }
+.insp-dl dt { color: var(--muted); }
+.insp-dl dd { margin: 0; }
+.bars { display: grid; gap: 3px; font-family: var(--mono); font-size: 12px; }
+.bars .b { display: grid; grid-template-columns: 2.6em 1fr 3.6em; gap: 6px; align-items: center; font-variant-numeric: tabular-nums; }
+.bars .track { height: 9px; background: var(--bg); border-radius: 3px; overflow: hidden; }
+.bars .fill { height: 100%; background: var(--accent); }
+.bars .b.cur .fill { background: var(--ink); }
+.bars .b.zero { color: var(--muted); opacity: 0.6; }
+.rule-row { display: grid; gap: 4px; margin-bottom: 9px; font-size: 13px; }
+.rule-row .seg button { padding: 2px 9px; font-size: 12px; }
+.slider { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; font-size: 13px; margin-bottom: 7px; align-items: center; }
+.slider input { grid-column: 1 / -1; width: 100%; accent-color: var(--accent); }
+.slider output { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.check { display: flex; gap: 8px; align-items: center; font-size: 13px; margin-bottom: 6px; }
+.hint { font-size: 12px; color: var(--muted); margin: 4px 0 0; }
+textarea { width: 100%; min-height: 120px; font-family: var(--greek); font-size: 15px; }
+input.scale { width: 100%; font-family: var(--mono); font-size: 12px; }
+
+.about { margin-top: 26px; border-top: 1px solid var(--rule); padding-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px 28px; }
+.about h2 { font-family: var(--display); font-weight: 400; font-size: 22px; margin: 0 0 6px; }
+.about p, .about li { max-width: 68ch; }
+.about ol { padding-left: 1.2em; margin: 0; }
+.about li { margin-bottom: 6px; font-size: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); margin: -4px 0 14px; align-items: center; }
+.sw { display: inline-block; width: 14px; height: 10px; vertical-align: -1px; margin-right: 5px; border-radius: 2px; }
+.tile.static { cursor: default; align-content: start; }
+.tile .t3 { font-size: 13px; color: var(--muted); }
+.vt { border-collapse: collapse; font-size: 13px; width: 100%; font-variant-numeric: tabular-nums; margin: 4px 0; }
+.vt th, .vt td { text-align: right; padding: 3px 6px; border-top: 1px solid var(--rule); font-weight: 400; }
+.vt th:first-child, .vt td:first-child { text-align: left; padding-left: 0; }
+.vt thead th { color: var(--muted); border-top: 0; font-size: 12px; }
+.vt td.hot { color: var(--mark); font-weight: 600; }
+.vt tr.best td { font-weight: 600; color: var(--ink); }
+.vt td:first-child { max-width: 15em; }
+.dimmed { opacity: .45; pointer-events: none; }
+.lostq { fill: var(--muted); color: var(--muted); font: 700 13px var(--ui); }
+.tile .t3.dl { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
+.tile .t3.dl span { flex: 1 1 12em; }
+.link.bad { stroke: var(--mark); stroke-width: 2.2; opacity: 1; }
+.link.lvl { stroke: var(--mark); opacity: 1; }
+.mk { stroke: var(--mark); stroke-width: 1.6; }
+.mk.lvl { fill: var(--surface); }
+.mk.bad { fill: var(--mark); }
+.notebar.sup { fill: var(--surface); stroke: var(--ink); stroke-width: 1.4; }
+.chip.bad { border-color: var(--mark); color: var(--mark); }
+.chip.lvl { border-color: var(--mark); border-style: dashed; }
+.seg button[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1 id="t-title">Singing Homer by the Accent<span class="gr">μῆνιν ἄειδε θεά</span></h1>
+      <p id="t-sub"></p>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-en" aria-pressed="true">EN</button>
+      <button type="button" id="lang-zh" aria-pressed="false">中文</button>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="field"><label for="sel-passage" id="t-passage">Passage</label>
+      <select id="sel-passage"></select></div>
+    <div class="seg" role="group" aria-label="Melody" id="seg-mode">
+      <button type="button" data-mode="likely" aria-pressed="true" id="b-likely">Most likely</button>
+      <button type="button" data-mode="impro" aria-pressed="false" id="b-impro">Improvise</button>
+      <button type="button" data-mode="attested" aria-pressed="false" id="b-att" hidden>Notated</button>
+    </div>
+    <button type="button" class="btn" id="b-reroll">New improvisation</button>
+    <button type="button" class="btn primary" id="b-play">▶ Play passage</button>
+    <button type="button" class="btn" id="b-clear">Release fixed notes</button>
+    <button type="button" class="btn" id="b-copy">Copy melody</button>
+    <span class="lbl" id="copy-msg" aria-live="polite"></span>
+  </div>
+
+  <div class="summary" id="summary"></div>
+  <div class="legend" id="legend"></div>
+
+  <div class="layout">
+    <main id="verses" aria-live="off"></main>
+    <aside class="rail">
+      <section class="panel" id="inspector" aria-live="polite"></section>
+      <details class="panel" open id="rules-panel"><summary><h2 id="t-rules">Rules</h2></summary><div id="rules"></div></details>
+      <details class="panel" id="weights-panel"><summary><h2 id="t-weights">Preferences</h2></summary><div id="weights"></div></details>
+      <details class="panel" id="sound-panel"><summary><h2 id="t-sound">Sound</h2></summary><div id="sound"></div></details>
+      <details class="panel" id="scale-panel"><summary><h2 id="t-scale">Tuning</h2></summary><div id="scalebox"></div></details>
+      <details class="panel" id="custom-panel"><summary><h2 id="t-custom">Your own verses</h2></summary><div id="custombox"></div></details>
+    </aside>
+  </div>
+
+  <section class="about" id="about"></section>
+</div>
+<script>
+/*ENGINE*/
+</script>
+<script>
+/*DATA*/
+</script>
+<script>
+/*ATTESTED*/
+</script>
+<script>
+/*APP*/
+</script>
+</body>
+</html>

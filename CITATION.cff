@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use this software or its transcriptions, please cite it as below."
+type: software
+title: "Singing Homer by the Accent: a probability model of accent-led melody in Greek hexameter"
+abstract: >-
+  An interactive, self-contained web page that turns the accent rules of Danek and
+  Hagel for Homeric singing into a probability model on West's four-note scale and
+  a seven-note scale: exact note probabilities for every syllable, the most likely
+  melody and sampled improvisations. The rules are checked against seven notated
+  pieces (Pöhlmann and West, Documents of Ancient Greek Music, nos. 20, 21, 23,
+  24, 25, 27, 28), transcribed syllable by syllable, and a step model learned from
+  those pieces can replace the hand-set rules.
+authors:
+  - alias: Skatophagos
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/Skatophagos/homeric-chanting"
+url: "https://koprophagos.neocities.org/homeric-chanting"
+keywords:
+  - Homer
+  - hexameter
+  - ancient Greek music
+  - pitch accent
+  - melody and accent
+  - Delphic paeans
+  - Mesomedes
+  - probabilistic model
+references:
+  - type: article
+    authors:
+      - family-names: West
+        given-names: Martin L.
+    title: "The Singing of Homer and the Modes of Early Greek Music"
+    journal: "Journal of Hellenic Studies"
+    volume: 101
+    year: 1981
+    start: 113
+    end: 129
+  - type: article
+    authors:
+      - family-names: Danek
+        given-names: Georg
+      - family-names: Hagel
+        given-names: Stefan
+    title: "Homer-Singen"
+    journal: "Wiener Humanistische Blätter"
+    volume: 37
+    year: 1995
+    start: 5
+    end: 20
+  - type: book
+    authors:
+      - family-names: Pöhlmann
+        given-names: Egert
+      - family-names: West
+        given-names: Martin L.
+    title: "Documents of Ancient Greek Music: The Extant Melodies and Fragments"
+    year: 2001
+    publisher:
+      name: Oxford University Press
